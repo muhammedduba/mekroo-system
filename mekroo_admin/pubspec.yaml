@@ -1,0 +1,79 @@
+name: mekroo_admin
+description: "Mekroo Admin — Flutter Web port of the transport network dashboard."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+
+  ## App Packages ##
+
+  # State Management
+  get: ^4.7.3
+
+  # Navigation
+  auto_route: ^11.1.0
+
+  # Dart packages
+  equatable: ^2.1.0
+  dartz: ^0.10.1
+
+  # HTTP Client
+  dio: ^5.11.1
+  logger: ^2.8.0
+
+  # Toast
+  bot_toast: ^4.1.3
+
+  # Time & locale
+  intl: ^0.20.3
+
+  # Generate id
+  uuid: ^4.6.0
+
+  # Fonts (bundled under assets/google_fonts, no runtime fetching)
+  google_fonts: ^8.2.1
+
+  # Icons
+  lucide_icons_flutter: ^4.0.1
+
+  # Animations
+  flutter_animate: ^4.5.2
+
+  # Map
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+
+  # Browser APIs (file download, leave-page warning)
+  web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # Timers in unit tests (toast lifetime)
+  fake_async: ^1.3.3
+
+  # Code Generation
+  build_runner: ^2.16.1
+  auto_route_generator: ^10.6.0
+
+flutter:
+
+  uses-material-design: true
+
+  # To add assets to your application :
+  assets:
+    - assets/google_fonts/

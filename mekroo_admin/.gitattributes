@@ -1,0 +1,2 @@
+# Byte-exact reference files (compared as-is by tests): never convert line endings
+test/fixtures/** -text

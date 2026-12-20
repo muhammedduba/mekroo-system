@@ -1,0 +1,3 @@
+tags:
+  # Pixel comparisons against the Windows baselines in test/goldens (specs/009-polish-and-parity research R7)
+  golden:
