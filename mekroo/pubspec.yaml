@@ -99,6 +99,7 @@ flutter:
   assets:
     - assets/images/
     - assets/map/
+    - assets/mock/
   #    - assets/fonts/
   #    - assets/icons/
   #    - assets/svgs/

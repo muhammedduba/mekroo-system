@@ -14,6 +14,9 @@ abstract class AppAssets {
   static const String splashVanShadow = '$_images/splash_van_shadow.png';
   static const String onboardingVan = '$_images/onboarding_van.png';
   static const String welcomeVan = '$_images/welcome_van.png';
+
+  /// Data of the in-app mock server (lines and stations of every governorate).
+  static const String mockGovernorateLines = '$_assets/mock/governorate_lines.json';
   static const String syriaFlag = '$_images/syria_flag.png';
   static const String syriaEmblem = '$_images/syria_emblem.png';
 

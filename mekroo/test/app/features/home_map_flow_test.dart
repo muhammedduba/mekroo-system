@@ -6,13 +6,16 @@ import 'package:maplibre_gl/maplibre_gl.dart' show MapLibreMap;
 import 'package:mekroo/app.dart';
 import 'package:mekroo/app/configs/animations/app_morph_sheet.dart';
 import 'package:mekroo/app/configs/enums/app_governorate_enum.dart';
+import 'package:mekroo/app/configs/extensions/app_route_format_extension.dart';
 import 'package:mekroo/app/core/services/app_bindings_services.dart';
 import 'package:mekroo/app/core/services/location/app_location_service.dart';
+import 'package:mekroo/app/features/home/data/models/route_leg_model.dart';
 import 'package:mekroo/app/features/home/map/design/controller/home_map_controller.dart';
 import 'package:mekroo/app/features/home/map/design/page/home_map_page.dart';
 import 'package:mekroo/app/features/home/search/design/page/home_search_page.dart';
 import 'package:mekroo/app/routes/app_pages.dart';
 import 'package:mekroo/app/routes/app_pages.gr.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../../helpers/fake_maplibre_platform.dart';
 
@@ -26,6 +29,8 @@ class _FakeLocationService extends AppLocationService {
 
 void main() {
   setUp(() {
+    // Requests read the saved token (none) on their way to the mock server.
+    SharedPreferences.setMockInitialValues({});
     // Registered first: the lazy (fenix) binding of the real service will not override it.
     Get.put<AppLocationService>(_FakeLocationService());
     AppBindingsServices().dependencies();
@@ -74,21 +79,22 @@ void main() {
 
     // Search: recent places, then results while typing
     await tester.tap(find.text('اذهب الى...'));
-    await tester.pumpAndSettle();
+    await settleRequests(tester);
     expect(find.byType(HomeSearchPage), findsOneWidget);
     expect(find.text('مؤخراً'), findsOneWidget);
-    expect(find.text('دوار الموكامبو'), findsOneWidget);
+    expect(find.text('الجميلية'), findsOneWidget, reason: 'Main stations of the city from the mock server');
 
-    await tester.enterText(find.byType(TextField), 'مشفى');
+    await tester.enterText(find.byType(TextField), 'السبيل');
     await settleRequests(tester);
     expect(find.text('مؤخراً'), findsNothing);
-    expect(find.text('حي الجامعة'), findsOneWidget);
+    expect(find.text('دوار السبيل'), findsOneWidget);
+    expect(find.text('AL/7'), findsOneWidget, reason: 'A station shows the lines stopping there');
 
-    await tester.tap(find.text('مشفى الرازي'));
+    await tester.tap(find.text('دوار السبيل'));
     await tester.pumpAndSettle();
     final place = map.state.value.selectedPlace!;
-    expect(place.name, 'مشفى الرازي');
-    expect(find.text('مشفى الرازي'), findsOneWidget, reason: 'The search bar shows the chosen place');
+    expect(place.name, 'دوار السبيل');
+    expect(find.text('دوار السبيل'), findsOneWidget, reason: 'The search bar shows the chosen place');
     expect(await map.map.center(), isAt(place.point), reason: 'The camera flies to the place');
 
     // Directions: the place is the destination, "your location" fills the start and searches
@@ -103,11 +109,16 @@ void main() {
     expect(find.byType(AppMorphSheet), findsOneWidget);
 
     // Collapsed sheet, as the design: rides count, distance, time, legs strip
+    final plan = map.state.value.routePlan!;
+    final rides = plan.legs.where((leg) => !leg.isWalk).toList();
+    expect(rides, hasLength(2), reason: 'From the center to دوار السبيل changes line once');
+    String details(RouteLegModel leg) => '${leg.lineCode} · ${leg.distanceMeters.asDistance} · ${leg.durationMinutes.asMinutes}';
+
     expect(find.text('2 محطة نقل'), findsOneWidget);
-    expect(find.text(' - 3 كم'), findsOneWidget);
-    expect(find.text('15'), findsOneWidget);
-    expect(find.text('باص القلعة'), findsOneWidget);
-    expect(revealOf(tester, 'A/6 · 1.4 كم · 7 د'), 0, reason: 'Leg details hidden while collapsed');
+    expect(find.text(' - ${plan.distanceMeters.asDistance}'), findsOneWidget);
+    expect(find.text('${plan.durationMinutes}'), findsOneWidget);
+    expect(find.text(rides.first.name), findsOneWidget);
+    expect(revealOf(tester, details(rides.first)), 0, reason: 'Leg details hidden while collapsed');
 
     // Drag the sheet up: the strip folds into the list, then the details appear
     final collapsedTop = tester.getTopLeft(find.byType(AppMorphSheet)).dy;
@@ -115,11 +126,12 @@ void main() {
     await tester.pumpAndSettle();
     expect(map.routeSheetAnimation.value, 1);
     expect(tester.getTopLeft(find.byType(AppMorphSheet)).dy, lessThan(collapsedTop));
-    expect(revealOf(tester, 'A/6 · 1.4 كم · 7 د'), 1);
-    expect(revealOf(tester, 'ساحة الجامعة - ادونيس - فيض - باب جنين - سبع بحرات - قلعة'), 1);
+    expect(revealOf(tester, details(rides.first)), 1);
+    expect(revealOf(tester, rides.first.stops.join(' - ')), 1);
 
     // Tapping a leg folds the sheet to show that leg on the map
-    await tester.tap(find.text('دائري شمالي'));
+    // The row's tap area lies over the text (warnIfMissed off).
+    await tester.tap(find.text(rides.last.name), warnIfMissed: false);
     await tester.pumpAndSettle();
     expect(map.routeSheetAnimation.value, 0);
 
@@ -135,7 +147,7 @@ void main() {
     final map = await openHomeMap(tester);
 
     await tester.tap(find.byIcon(Icons.directions_rounded));
-    await tester.pumpAndSettle();
+    await settleRequests(tester);
     expect(find.text('نقطة البداية'), findsOneWidget);
     expect(find.text('الى مكان..'), findsOneWidget);
 
@@ -145,17 +157,17 @@ void main() {
     expect(find.text('تأكيد الموقع'), findsOneWidget);
 
     await tester.tap(find.text('تأكيد الموقع'));
-    await tester.pumpAndSettle();
+    await settleRequests(tester);
     expect(find.text('تأكيد الموقع'), findsNothing);
     expect(find.text('موقع محدد على الخريطة'), findsOneWidget);
 
     // A recent place completes the destination and opens the route
-    await tester.tap(find.text('دوار الموكامبو'));
+    await tester.tap(find.text('الجميلية'));
     await settleRequests(tester);
     final query = map.state.value.directionQuery!;
     expect(query.origin.label, 'موقع محدد على الخريطة');
     expect(query.origin.point, isAt(AppGovernorateEnum.aleppo.center), reason: 'The picker opens on the city');
-    expect(query.destination.name, 'دوار الموكامبو');
+    expect(query.destination.name, 'الجميلية');
     expect(find.byType(AppMorphSheet), findsOneWidget);
 
     // Swap from the header re-plans the route the other way

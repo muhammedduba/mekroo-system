@@ -2,7 +2,7 @@ import 'package:get/get.dart';
 import 'package:mekroo/app/core/controller/network/network_controller.dart';
 import 'package:mekroo/app/core/controller/theme/theme_controller.dart';
 import 'package:mekroo/app/core/services/location/app_location_service.dart';
-import 'package:mekroo/app/features/home/data/repository/home_fake_repository.dart';
+import 'package:mekroo/app/features/home/data/repository/home_remote_repository.dart';
 import 'package:mekroo/app/features/home/data/repository/home_repository.dart';
 import 'package:mekroo/app/features/home/map/design/controller/home_map_controller.dart';
 import 'package:mekroo/app/features/home/search/design/controller/home_search_controller.dart';
@@ -57,9 +57,9 @@ class AppBindingsServices extends Bindings {
     );
 
     /// Home data
-    // TODO(backend): register the API implementation of HomeRepository instead of the fake one.
+    // Answered by the in-app mock server while AppUrls.useMockBackend is true.
     Get.lazyPut<HomeRepository>(
-      () => HomeFakeRepository(),
+      () => HomeRemoteRepository(),
       fenix: true,
     );
 

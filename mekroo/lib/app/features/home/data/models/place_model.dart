@@ -20,6 +20,14 @@ class PlaceModel extends Equatable {
     this.type = PlaceTypeEnum.place,
   });
 
+  /// A place from the API: `{id, name, address, lat, lng}`.
+  factory PlaceModel.fromJson(Map<String, dynamic> json) => PlaceModel(
+        id: '${json['id']}',
+        name: json['name'] as String? ?? AppConstants.emptyText,
+        address: json['address'] as String?,
+        point: LatLng((json['lat'] as num).toDouble(), (json['lng'] as num).toDouble()),
+      );
+
   factory PlaceModel.currentLocation(LatLng point) => PlaceModel(
         id: 'current_location',
         name: AppConstants.emptyText,

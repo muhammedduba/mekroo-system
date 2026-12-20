@@ -9,6 +9,10 @@ class RoutePlanModel extends Equatable {
 
   const RoutePlanModel({required this.legs});
 
+  factory RoutePlanModel.fromJson(Map<String, dynamic> json) => RoutePlanModel(
+        legs: [for (final leg in json['legs'] as List? ?? const []) RouteLegModel.fromJson(leg as Map<String, dynamic>)],
+      );
+
   int get durationMinutes => legs.fold(0, (total, leg) => total + leg.durationMinutes);
 
   int get distanceMeters => legs.fold(0, (total, leg) => total + leg.distanceMeters);

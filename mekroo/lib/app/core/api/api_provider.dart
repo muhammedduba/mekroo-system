@@ -4,6 +4,7 @@ import 'package:mekroo/app/configs/constant/app_constants.dart';
 import 'package:mekroo/app/configs/constant/app_urls.dart';
 import 'package:mekroo/app/configs/storage/app_preference_storage.dart';
 import 'package:mekroo/app/core/api/auth_interceptor.dart';
+import 'package:mekroo/app/core/api/mock/mock_backend_interceptor.dart';
 import 'package:mekroo/app/core/api/network_logger.dart';
 
 class ApiProvider {
@@ -33,6 +34,10 @@ class ApiProvider {
     }
     if (_dio.interceptors.whereType<_ApiDebugInterceptor>().isEmpty) {
       _dio.interceptors.add(_ApiDebugInterceptor());
+    }
+    // Last, so requests pass the same headers and logs as with the real server.
+    if (AppUrls.useMockBackend && _dio.interceptors.whereType<MockBackendInterceptor>().isEmpty) {
+      _dio.interceptors.add(MockBackendInterceptor());
     }
   }
 

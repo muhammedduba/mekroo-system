@@ -41,7 +41,11 @@ class AppMapLayout extends StatelessWidget {
     return LayoutBuilder(
       builder: (context, constraints) {
         final viewport = constraints.biggest;
-        controller.updateViewport(viewport, pixelRatio);
+        controller.updateViewport(
+          viewport,
+          pixelRatio,
+          reduceMotion: MediaQuery.maybeDisableAnimationsOf(context) ?? false,
+        );
 
         return maplibre.MapLibreMap(
           styleString: AppAssets.mapStyle,

@@ -35,6 +35,21 @@ class RouteLegModel extends Equatable {
     this.lineIndex = -1,
   });
 
+  /// A leg from the API, `points` as `[[lat, lng], ...]`.
+  factory RouteLegModel.fromJson(Map<String, dynamic> json) => RouteLegModel(
+        type: json['type'] == 'ride' ? RouteLegTypeEnum.ride : RouteLegTypeEnum.walk,
+        name: json['name'] as String? ?? AppConstants.emptyText,
+        lineCode: json['line_code'] as String?,
+        distanceMeters: (json['distance_meters'] as num? ?? 0).toInt(),
+        durationMinutes: (json['duration_minutes'] as num? ?? 0).toInt(),
+        lineIndex: (json['line_index'] as num? ?? -1).toInt(),
+        stops: [for (final stop in json['stops'] as List? ?? const []) '$stop'],
+        points: [
+          for (final point in json['points'] as List? ?? const [])
+            LatLng(((point as List)[0] as num).toDouble(), (point[1] as num).toDouble()),
+        ],
+      );
+
   bool get isWalk => type == RouteLegTypeEnum.walk;
 
   @override
