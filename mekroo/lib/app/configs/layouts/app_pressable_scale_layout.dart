@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 enum AppPressEffect { scale, color, scaleAndColor, containerColor }
 
@@ -101,17 +102,21 @@ class _AppPressableLayoutState extends State<AppPressableLayout> {
     }
 
     if (isScale) {
+      // Sinks fast under the finger, springs back past its size on release (iOS feel).
       content = AnimatedScale(
         scale: _isPressed ? widget.scale : 1.0,
-        duration: widget.duration,
-        curve: Curves.easeOut,
+        duration: _isPressed ? widget.duration : widget.duration * 3,
+        curve: _isPressed ? Curves.easeOut : Curves.easeOutBack,
         child: content,
       );
     }
 
     return GestureDetector(
       behavior: HitTestBehavior.translucent,
-      onTapDown: (_) => _setPressed(true),
+      onTapDown: (_) {
+        HapticFeedback.selectionClick();
+        _setPressed(true);
+      },
       onTapUp: (_) {
         _setPressed(false);
         widget.onTap();

@@ -22,7 +22,11 @@ void main() {
       for (final line in city.lines) {
         expect(line.stops, hasLength(7), reason: line.code);
       }
-      expect(city.linesThrough(city.stations.first.id).length, greaterThanOrEqualTo(3), reason: 'Hub of ${governorate.name}');
+      expect(
+        city.linesThrough(city.stations.first.id).length,
+        greaterThanOrEqualTo(3),
+        reason: 'Hub of ${governorate.name}',
+      );
       expect(city.center.latitude, closeTo(governorate.center.latitude, 1e-6));
     }
   });

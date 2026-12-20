@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'package:mekroo/app/configs/animations/app_blur_reveal.dart';
+import 'package:mekroo/app/configs/animations/app_fade_slide_in.dart';
+import 'package:mekroo/app/configs/animations/app_spring_in.dart';
+import 'package:mekroo/app/configs/animations/app_text_swap.dart';
 import 'package:mekroo/app/configs/constant/app_constants.dart';
 import 'package:mekroo/app/configs/constant/app_dimensions.dart';
 import 'package:mekroo/app/configs/constant/app_strings.dart';
@@ -21,53 +25,63 @@ class WelcomeCityFormView extends GetView<WelcomeController> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         // "المدينة" Label
-        Text(
-          AppStrings.city.tr,
-          style: context.labelSmall.copyWith(
-            color: AppColors.textSecondaryLight,
-            fontSize: AppDimensions.fontSize12.sp,
-            fontWeight: FontWeight.w600,
+        AppBlurReveal(
+          delay: const Duration(milliseconds: 1050),
+          child: Text(
+            AppStrings.city.tr,
+            style: context.labelSmall.copyWith(
+              color: AppColors.textSecondaryLight,
+              fontSize: AppDimensions.fontSize12.sp,
+              fontWeight: FontWeight.w600,
+            ),
           ),
         ),
 
         SizedBox(height: AppDimensions.paddingOrMargin8.h),
 
         // City Selector Dropdown Card (Radius matches the button radius: 28.r)
-        Obx(
-          () => AppPressableLayout(
-            onTap: () => _showCityPickerBottomSheet(context),
-            effect: AppPressEffect.scale,
-            scale: 0.98,
-            child: Container(
-              height: 52.h,
-              padding: EdgeInsets.symmetric(
-                horizontal: AppDimensions.paddingOrMargin20.w,
-              ),
-              decoration: BoxDecoration(
-                color: AppColors.dividerLight,
-                borderRadius: BorderRadius.circular(AppDimensions.paddingOrMargin28.r),
-                border: Border.all(
-                  color: AppColors.borderLight,
-                  width: AppConstants.border1_2,
+        AppBlurReveal(
+          delay: const Duration(milliseconds: 1120),
+          child: Obx(
+            () => AppPressableLayout(
+              onTap: () => _showCityPickerBottomSheet(context),
+              effect: AppPressEffect.scale,
+              scale: 0.98,
+              child: Container(
+                height: 52.h,
+                padding: EdgeInsets.symmetric(
+                  horizontal: AppDimensions.paddingOrMargin20.w,
                 ),
-              ),
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                children: [
-                  Text(
-                    controller.state.value.selectedCityKey.tr,
-                    style: context.titleMedium.copyWith(
-                      color: AppColors.primary,
-                      fontSize: AppDimensions.fontSize15.sp,
-                      fontWeight: FontWeight.w600,
+                decoration: BoxDecoration(
+                  color: AppColors.dividerLight,
+                  borderRadius: BorderRadius.circular(AppDimensions.paddingOrMargin28.r),
+                  border: Border.all(
+                    color: AppColors.borderLight,
+                    width: AppConstants.border1_2,
+                  ),
+                ),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    // The new city rolls in when it changes
+                    AppTextSwap(
+                      child: Text(
+                        controller.state.value.selectedCityKey.tr,
+                        key: ValueKey(controller.state.value.selectedCityKey),
+                        style: context.titleMedium.copyWith(
+                          color: AppColors.primary,
+                          fontSize: AppDimensions.fontSize15.sp,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
                     ),
-                  ),
-                  Icon(
-                    Icons.keyboard_arrow_down_rounded,
-                    color: AppColors.textSecondaryLight,
-                    size: AppDimensions.iconSize22.w,
-                  ),
-                ],
+                    Icon(
+                      Icons.keyboard_arrow_down_rounded,
+                      color: AppColors.textSecondaryLight,
+                      size: AppDimensions.iconSize22.w,
+                    ),
+                  ],
+                ),
               ),
             ),
           ),
@@ -76,30 +90,34 @@ class WelcomeCityFormView extends GetView<WelcomeController> {
         SizedBox(height: AppDimensions.paddingOrMargin24.h),
 
         // "متابعة" Primary Continue Button
-        AppPressableLayout(
-          onTap: () => controller.on(event: WelcomeEvent.continueToHome()),
-          effect: AppPressEffect.scale,
-          scale: 0.97,
-          child: Container(
-            height: 54.h,
-            decoration: BoxDecoration(
-              color: AppColors.primary,
-              borderRadius: BorderRadius.circular(AppDimensions.paddingOrMargin28.r),
-              boxShadow: [
-                BoxShadow(
-                  color: AppColors.primary.withValues(alpha: AppConstants.opacity0_3),
-                  blurRadius: 16,
-                  offset: const Offset(0, 6),
+        AppBlurReveal(
+          delay: const Duration(milliseconds: 1190),
+          from: const Offset(0, 22),
+          child: AppPressableLayout(
+            onTap: () => controller.on(event: WelcomeEvent.continueToHome()),
+            effect: AppPressEffect.scale,
+            scale: 0.97,
+            child: Container(
+              height: 54.h,
+              decoration: BoxDecoration(
+                color: AppColors.primary,
+                borderRadius: BorderRadius.circular(AppDimensions.paddingOrMargin28.r),
+                boxShadow: [
+                  BoxShadow(
+                    color: AppColors.primary.withValues(alpha: AppConstants.opacity0_3),
+                    blurRadius: 16,
+                    offset: const Offset(0, 6),
+                  ),
+                ],
+              ),
+              alignment: Alignment.center,
+              child: Text(
+                AppStrings.continueText.tr,
+                style: context.titleMedium.copyWith(
+                  color: AppColors.white,
+                  fontWeight: FontWeight.w700,
+                  fontSize: AppDimensions.fontSize16.sp,
                 ),
-              ],
-            ),
-            alignment: Alignment.center,
-            child: Text(
-              AppStrings.continueText.tr,
-              style: context.titleMedium.copyWith(
-                color: AppColors.white,
-                fontWeight: FontWeight.w700,
-                fontSize: AppDimensions.fontSize16.sp,
               ),
             ),
           ),
@@ -108,21 +126,24 @@ class WelcomeCityFormView extends GetView<WelcomeController> {
         SizedBox(height: AppDimensions.paddingOrMargin14.h),
 
         // "تواصل مع الدعم" Contact Support Action Link
-        AppPressableLayout(
-          onTap: () => controller.on(event: WelcomeEvent.contactSupport()),
-          effect: AppPressEffect.scale,
-          scale: 0.96,
-          child: Padding(
-            padding: EdgeInsets.symmetric(vertical: AppDimensions.paddingOrMargin6.h),
-            child: Text(
-              AppStrings.contactSupport.tr,
-              textAlign: TextAlign.center,
-              style: context.bodyMedium.copyWith(
-                color: AppColors.textSecondaryLight,
-                fontSize: AppDimensions.fontSize13.sp,
-                fontWeight: FontWeight.w600,
-                decoration: TextDecoration.underline,
-                decorationColor: AppColors.textSecondaryLight.withValues(alpha: 0.5),
+        AppBlurReveal(
+          delay: const Duration(milliseconds: 1260),
+          child: AppPressableLayout(
+            onTap: () => controller.on(event: WelcomeEvent.contactSupport()),
+            effect: AppPressEffect.scale,
+            scale: 0.96,
+            child: Padding(
+              padding: EdgeInsets.symmetric(vertical: AppDimensions.paddingOrMargin6.h),
+              child: Text(
+                AppStrings.contactSupport.tr,
+                textAlign: TextAlign.center,
+                style: context.bodyMedium.copyWith(
+                  color: AppColors.textSecondaryLight,
+                  fontSize: AppDimensions.fontSize13.sp,
+                  fontWeight: FontWeight.w600,
+                  decoration: TextDecoration.underline,
+                  decorationColor: AppColors.textSecondaryLight.withValues(alpha: 0.5),
+                ),
               ),
             ),
           ),
@@ -196,34 +217,40 @@ class WelcomeCityFormView extends GetView<WelcomeController> {
                       final isSelected =
                           cityKey == controller.state.value.selectedCityKey;
 
-                      return ListTile(
-                        contentPadding: EdgeInsets.symmetric(
-                          horizontal: AppDimensions.paddingOrMargin12.w,
-                          vertical: AppDimensions.paddingOrMargin4.h,
-                        ),
-                        title: Text(
-                          cityKey.tr,
-                          style: context.titleMedium.copyWith(
-                            color: isSelected
-                                ? AppColors.primary
-                                : AppColors.textPrimaryLight,
-                            fontWeight: isSelected
-                                ? FontWeight.w700
-                                : FontWeight.w500,
-                            fontSize: AppDimensions.fontSize15.sp,
+                      return AppFadeSlideIn(
+                        index: index,
+                        child: ListTile(
+                          contentPadding: EdgeInsets.symmetric(
+                            horizontal: AppDimensions.paddingOrMargin12.w,
+                            vertical: AppDimensions.paddingOrMargin4.h,
                           ),
+                          title: Text(
+                            cityKey.tr,
+                            style: context.titleMedium.copyWith(
+                              color: isSelected
+                                  ? AppColors.primary
+                                  : AppColors.textPrimaryLight,
+                              fontWeight: isSelected
+                                  ? FontWeight.w700
+                                  : FontWeight.w500,
+                              fontSize: AppDimensions.fontSize15.sp,
+                            ),
+                          ),
+                          trailing: isSelected
+                              ? AppSpringIn(
+                                  delay: const Duration(milliseconds: 250),
+                                  child: Icon(
+                                    Icons.check_circle_rounded,
+                                    color: AppColors.primary,
+                                    size: AppDimensions.iconSize22.w,
+                                  ),
+                                )
+                              : null,
+                          onTap: () {
+                            controller.on(event: WelcomeEvent.citySelected(cityKey));
+                            Navigator.pop(ctx);
+                          },
                         ),
-                        trailing: isSelected
-                            ? Icon(
-                                Icons.check_circle_rounded,
-                                color: AppColors.primary,
-                                size: AppDimensions.iconSize22.w,
-                              )
-                            : null,
-                        onTap: () {
-                          controller.on(event: WelcomeEvent.citySelected(cityKey));
-                          Navigator.pop(ctx);
-                        },
                       );
                     },
                   ),

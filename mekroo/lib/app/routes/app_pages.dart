@@ -1,4 +1,5 @@
 import 'package:auto_route/auto_route.dart';
+import 'package:mekroo/app/configs/animations/app_page_transitions.dart';
 import 'package:mekroo/app/configs/animations/app_sheet_route.dart';
 import 'package:mekroo/app/configs/constant/app_constants.dart';
 
@@ -25,13 +26,13 @@ class AppPages extends RootStackRouter {
     /// Home map page route
     AutoRoute(page: HomeMapRoute.page, path: AppRoutes.home),
 
-    /// Home search & directions page route (fades in over the map)
+    /// Home search & directions page route (rises and sharpens over the map)
     CustomRoute(
       page: HomeSearchRoute.page,
       path: AppRoutes.homeSearch,
-      transitionsBuilder: TransitionsBuilders.fadeIn,
-      duration: const Duration(milliseconds: AppConstants.duration250),
-      reverseDuration: const Duration(milliseconds: AppConstants.duration200),
+      transitionsBuilder: AppRevealTransitions.rise,
+      duration: const Duration(milliseconds: AppConstants.duration400),
+      reverseDuration: const Duration(milliseconds: AppConstants.duration250),
     ),
 
     /// Info (details) sheet over the map

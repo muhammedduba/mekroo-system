@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'package:mekroo/app/configs/constant/app_constants.dart';
 import 'package:mekroo/app/configs/constant/app_dimensions.dart';
 import 'package:mekroo/app/configs/constant/app_strings.dart';
 import 'package:mekroo/app/configs/layouts/app_circle_button_layout.dart';
@@ -80,10 +81,14 @@ class AppDirectionFieldsLayout extends StatelessWidget {
                 SizedBox(
                   height: fieldHeight,
                   child: Center(
-                    child: _SideAction(
-                      icon: Icons.swap_vert_rounded,
-                      semanticLabel: AppStrings.swap.tr,
+                    // Half a turn on every swap, with a little overshoot
+                    child: _SpinOnTap(
                       onTap: onSwap,
+                      builder: (onTap) => _SideAction(
+                        icon: Icons.swap_vert_rounded,
+                        semanticLabel: AppStrings.swap.tr,
+                        onTap: onTap,
+                      ),
                     ),
                   ),
                 ),
@@ -168,6 +173,36 @@ class _RouteGlyph extends StatelessWidget {
         Icon(Icons.pin_drop_outlined, size: pin, color: AppColors.textSecondaryLight),
         SizedBox(height: (fieldHeight - pin) / 2),
       ],
+    );
+  }
+}
+
+/// Turns its child half a turn each time it is tapped.
+class _SpinOnTap extends StatefulWidget {
+  final VoidCallback onTap;
+  final Widget Function(VoidCallback onTap) builder;
+
+  const _SpinOnTap({required this.onTap, required this.builder});
+
+  @override
+  State<_SpinOnTap> createState() => _SpinOnTapState();
+}
+
+class _SpinOnTapState extends State<_SpinOnTap> {
+  double _turns = 0;
+
+  void _onTap() {
+    setState(() => _turns += 0.5);
+    widget.onTap();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedRotation(
+      turns: _turns,
+      duration: const Duration(milliseconds: AppConstants.duration500),
+      curve: Curves.easeOutBack,
+      child: widget.builder(_onTap),
     );
   }
 }

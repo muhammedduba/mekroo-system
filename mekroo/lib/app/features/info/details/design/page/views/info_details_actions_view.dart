@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'package:mekroo/app/configs/animations/app_fade_slide_in.dart';
 import 'package:mekroo/app/configs/constant/app_dimensions.dart';
 import 'package:mekroo/app/configs/constant/app_strings.dart';
 import 'package:mekroo/app/configs/layouts/app_menu_button_layout.dart';
@@ -20,24 +21,36 @@ class InfoDetailsActionsView extends GetView<InfoDetailsController> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const _GroupDivider(),
-        AppMenuButtonLayout(
-          label: AppStrings.sendSuggestion.tr,
-          onTap: () => controller.on(event: InfoDetailsEvent.suggestionPressed()),
+        AppFadeSlideIn(
+          index: 4,
+          child: AppMenuButtonLayout(
+            label: AppStrings.sendSuggestion.tr,
+            onTap: () => controller.on(event: InfoDetailsEvent.suggestionPressed()),
+          ),
         ),
         gap,
-        AppMenuButtonLayout(
-          label: AppStrings.offlineMaps.tr,
-          onTap: () => controller.on(event: InfoDetailsEvent.offlineMapsPressed()),
+        AppFadeSlideIn(
+          index: 5,
+          child: AppMenuButtonLayout(
+            label: AppStrings.offlineMaps.tr,
+            onTap: () => controller.on(event: InfoDetailsEvent.offlineMapsPressed()),
+          ),
         ),
         const _GroupDivider(),
-        AppMenuButtonLayout(
-          label: AppStrings.rateApp.tr,
-          onTap: () => controller.on(event: InfoDetailsEvent.rateAppPressed()),
+        AppFadeSlideIn(
+          index: 6,
+          child: AppMenuButtonLayout(
+            label: AppStrings.rateApp.tr,
+            onTap: () => controller.on(event: InfoDetailsEvent.rateAppPressed()),
+          ),
         ),
         gap,
-        AppMenuButtonLayout(
-          label: AppStrings.shareApp.tr,
-          onTap: () => controller.on(event: InfoDetailsEvent.shareAppPressed()),
+        AppFadeSlideIn(
+          index: 7,
+          child: AppMenuButtonLayout(
+            label: AppStrings.shareApp.tr,
+            onTap: () => controller.on(event: InfoDetailsEvent.shareAppPressed()),
+          ),
         ),
       ],
     );

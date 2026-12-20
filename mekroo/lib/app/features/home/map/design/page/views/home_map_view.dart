@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'package:mekroo/app/configs/animations/app_spring_in.dart';
 import 'package:mekroo/app/configs/constant/app_constants.dart';
 import 'package:mekroo/app/configs/constant/app_dimensions.dart';
 import 'package:mekroo/app/configs/constant/app_strings.dart';
@@ -33,6 +34,8 @@ class HomeMapView extends GetView<HomeMapController> {
 class _MapActions extends GetView<HomeMapController> {
   const _MapActions();
 
+  static const Duration _popDelay = Duration(milliseconds: AppConstants.duration400);
+
   @override
   Widget build(BuildContext context) {
     return PositionedDirectional(
@@ -54,22 +57,30 @@ class _MapActions extends GetView<HomeMapController> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  AppCircleButtonLayout(
-                    icon: Icons.my_location_rounded,
-                    onTap: () => controller.on(event: HomeMapEvent.myLocationPressed()),
-                    semanticLabel: AppStrings.locateMe.tr,
-                    size: AppDimensions.mapLocationButtonSize.w,
-                    iconColor: state.userLocation == null ? AppColors.primary : AppColors.mapBlue,
-                    isLoading: state.isLocating,
+                  // Both pop in once the map is there, one after the other
+                  AppSpringIn(
+                    delay: _popDelay,
+                    child: AppCircleButtonLayout(
+                      icon: Icons.my_location_rounded,
+                      onTap: () => controller.on(event: HomeMapEvent.myLocationPressed()),
+                      semanticLabel: AppStrings.locateMe.tr,
+                      size: AppDimensions.mapLocationButtonSize.w,
+                      iconColor: state.userLocation == null ? AppColors.primary : AppColors.mapBlue,
+                      isLoading: state.isLocating,
+                    ),
                   ),
                   SizedBox(height: AppDimensions.paddingOrMargin12.h),
-                  AppCircleButtonLayout(
-                    icon: Icons.directions_rounded,
-                    onTap: () => controller.on(event: HomeMapEvent.directionsPressed()),
-                    semanticLabel: AppStrings.directions.tr,
-                    size: AppDimensions.mapDirectionButtonSize.w,
-                    backgroundColor: AppColors.primary,
-                    iconColor: AppColors.white,
+                  AppSpringIn(
+                    index: 1,
+                    delay: _popDelay,
+                    child: AppCircleButtonLayout(
+                      icon: Icons.directions_rounded,
+                      onTap: () => controller.on(event: HomeMapEvent.directionsPressed()),
+                      semanticLabel: AppStrings.directions.tr,
+                      size: AppDimensions.mapDirectionButtonSize.w,
+                      backgroundColor: AppColors.primary,
+                      iconColor: AppColors.white,
+                    ),
                   ),
                 ],
               ),

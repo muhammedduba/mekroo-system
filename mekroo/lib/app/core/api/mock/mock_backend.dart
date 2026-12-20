@@ -31,8 +31,9 @@ class MockBackend {
   static Future<MockBackend> _load() async {
     // Decoded here, not with loadString (a background isolate for big files): it is small and also loads in tests.
     final bytes = await rootBundle.load(AppAssets.mockGovernorateLines);
-    final json = jsonDecode(utf8.decode(bytes.buffer.asUint8List(bytes.offsetInBytes, bytes.lengthInBytes)))
-        as Map<String, dynamic>;
+    final json = jsonDecode(
+      utf8.decode(bytes.buffer.asUint8List(bytes.offsetInBytes, bytes.lengthInBytes)),
+    ) as Map<String, dynamic>;
     return MockBackend.fromJson(json);
   }
 
@@ -81,7 +82,11 @@ class MockBackend {
   }
 
   /// GET governorates/{key}/places?search=  (popular=true: the main stations)
-  List<Map<String, dynamic>> places(String governorate, {String search = AppConstants.emptyText, bool popular = false}) {
+  List<Map<String, dynamic>> places(
+    String governorate, {
+    String search = AppConstants.emptyText,
+    bool popular = false,
+  }) {
     final city = _cities[governorate];
     if (city == null) return const [];
 
@@ -123,7 +128,8 @@ class MockBackend {
 
         for (var alight = 0; alight < line.stops.length; alight++) {
           if (alight == board) continue;
-          final cost = toBoard +
+          final cost =
+              toBoard +
               boardingWait +
               line.rideMeters(board, alight) / rideSpeed +
               walk(line.stops[alight].point, destination);
@@ -147,7 +153,8 @@ class MockBackend {
 
           for (var board = 0; board < first.stops.length; board++) {
             if (board == change) continue;
-            final firstPart = walk(origin, first.stops[board].point) +
+            final firstPart =
+                walk(origin, first.stops[board].point) +
                 boardingWait +
                 first.rideMeters(board, change) / rideSpeed +
                 transferWait;
@@ -155,15 +162,13 @@ class MockBackend {
 
             for (var alight = 0; alight < second.stops.length; alight++) {
               if (alight == changeOnSecond) continue;
-              final cost = firstPart +
+              final cost =
+                  firstPart +
                   second.rideMeters(changeOnSecond, alight) / rideSpeed +
                   walk(second.stops[alight].point, destination);
               if (cost < bestCost) {
                 bestCost = cost;
-                best = _legs(origin, destination, [
-                  _Ride(first, board, change),
-                  _Ride(second, changeOnSecond, alight),
-                ]);
+                best = _legs(origin, destination, [_Ride(first, board, change), _Ride(second, changeOnSecond, alight)]);
               }
             }
           }
@@ -213,12 +218,12 @@ class MockBackend {
   //endregion Planning
 
   Map<String, dynamic> _placeJson(MockCity city, MockStation station) => {
-        'id': station.id,
-        'name': station.name,
-        'address': [for (final line in city.linesThrough(station.id)) line.code].join(' · '),
-        'lat': station.point.latitude,
-        'lng': station.point.longitude,
-      };
+    'id': station.id,
+    'name': station.name,
+    'address': [for (final line in city.linesThrough(station.id)) line.code].join(' · '),
+    'lat': station.point.latitude,
+    'lng': station.point.longitude,
+  };
 
   static List<double> _pointJson(LatLng point) => [point.latitude, point.longitude];
 
@@ -288,10 +293,10 @@ class MockStation {
   const MockStation({required this.id, required this.name, required this.point});
 
   factory MockStation.fromJson(Map<String, dynamic> json) => MockStation(
-        id: json['id'] as String,
-        name: json['name'] as String,
-        point: LatLng((json['lat'] as num).toDouble(), (json['lng'] as num).toDouble()),
-      );
+    id: json['id'] as String,
+    name: json['name'] as String,
+    point: LatLng((json['lat'] as num).toDouble(), (json['lng'] as num).toDouble()),
+  );
 
   Map<String, dynamic> toJson() => {'id': id, 'name': name, 'lat': point.latitude, 'lng': point.longitude};
 }
@@ -346,7 +351,6 @@ class _Ride {
 
   MockStation get to => line.stops[end];
 
-  List<MockStation> get stops => start <= end
-      ? line.stops.sublist(start, end + 1)
-      : line.stops.sublist(end, start + 1).reversed.toList();
+  List<MockStation> get stops =>
+      start <= end ? line.stops.sublist(start, end + 1) : line.stops.sublist(end, start + 1).reversed.toList();
 }

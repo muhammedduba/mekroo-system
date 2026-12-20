@@ -146,8 +146,10 @@ class AppMapMotion {
     if (linesChanged && to.lines.isNotEmpty) {
       _incoming = _Route(to.lines);
       _drawStart = (_outgoing == null ? 0 : AppMapMotionSpec.retractDuration * 0.55) + AppMapMotionSpec.drawDelay;
-      _drawDuration = (AppMapMotionSpec.drawMinDuration + AppMapMotionSpec.drawPerLine * to.lines.length)
-          .clamp(AppMapMotionSpec.drawMinDuration, AppMapMotionSpec.drawMaxDuration);
+      _drawDuration = (AppMapMotionSpec.drawMinDuration + AppMapMotionSpec.drawPerLine * to.lines.length).clamp(
+        AppMapMotionSpec.drawMinDuration,
+        AppMapMotionSpec.drawMaxDuration,
+      );
       _end = math.max(_end, _travelEnd);
     }
     if (_outgoing != null) _end = math.max(_end, AppMapMotionSpec.retractDuration);
@@ -277,31 +279,37 @@ class AppMapMotion {
     switch (marker.style) {
       case AppMapMarkerStyleEnum.userLocation:
         for (var ring = 0; ring < AppMapMotionSpec.userRipples; ring++) {
-          _ripples.add(_Ripple(
-            point: marker.point,
-            color: marker.color,
-            start: start + ring * AppMapMotionSpec.userRippleGap,
-            duration: AppMapMotionSpec.userRippleDuration,
-            to: AppMapMotionSpec.userRippleTo,
-          ));
+          _ripples.add(
+            _Ripple(
+              point: marker.point,
+              color: marker.color,
+              start: start + ring * AppMapMotionSpec.userRippleGap,
+              duration: AppMapMotionSpec.userRippleDuration,
+              to: AppMapMotionSpec.userRippleTo,
+            ),
+          );
         }
       case AppMapMarkerStyleEnum.pin:
         // When the pin first touches the ground.
-        _ripples.add(_Ripple(
-          point: marker.point,
-          color: marker.color,
-          start: start + AppMapMotionSpec.dropDuration * _pinImpact,
-          duration: AppMapMotionSpec.rippleDuration,
-          to: AppMapMotionSpec.rippleTo,
-        ));
+        _ripples.add(
+          _Ripple(
+            point: marker.point,
+            color: marker.color,
+            start: start + AppMapMotionSpec.dropDuration * _pinImpact,
+            duration: AppMapMotionSpec.rippleDuration,
+            to: AppMapMotionSpec.rippleTo,
+          ),
+        );
       case AppMapMarkerStyleEnum.station || AppMapMarkerStyleEnum.origin:
-        _ripples.add(_Ripple(
-          point: marker.point,
-          color: marker.color,
-          start: start,
-          duration: AppMapMotionSpec.rippleDuration,
-          to: AppMapMotionSpec.rippleTo,
-        ));
+        _ripples.add(
+          _Ripple(
+            point: marker.point,
+            color: marker.color,
+            start: start,
+            duration: AppMapMotionSpec.rippleDuration,
+            to: AppMapMotionSpec.rippleTo,
+          ),
+        );
     }
   }
 
@@ -313,31 +321,37 @@ class AppMapMotion {
       final behind = drawn - route.length * AppMapMotionSpec.cometTailStep * dot;
       if (behind <= 0) continue;
       final fade = 1 - dot / (AppMapMotionSpec.cometTail + 1);
-      effects.add(AppMapEffect(
-        point: route.pointAt(behind),
-        color: color,
-        radius: AppMapMotionSpec.cometCore * (0.5 + fade * 0.6),
-        fillOpacity: 0.55 * fade,
-        blur: 0.4,
-      ));
+      effects.add(
+        AppMapEffect(
+          point: route.pointAt(behind),
+          color: color,
+          radius: AppMapMotionSpec.cometCore * (0.5 + fade * 0.6),
+          fillOpacity: 0.55 * fade,
+          blur: 0.4,
+        ),
+      );
     }
     effects
-      ..add(AppMapEffect(
-        point: route.pointAt(drawn),
-        color: color,
-        radius: AppMapMotionSpec.cometGlow,
-        fillOpacity: 0.32,
-        blur: 0.9,
-      ))
-      ..add(AppMapEffect(
-        point: route.pointAt(drawn),
-        color: AppColors.white,
-        radius: AppMapMotionSpec.cometCore,
-        fillOpacity: 1,
-        strokeWidth: 2.5,
-        strokeOpacity: 1,
-        strokeColor: color,
-      ));
+      ..add(
+        AppMapEffect(
+          point: route.pointAt(drawn),
+          color: color,
+          radius: AppMapMotionSpec.cometGlow,
+          fillOpacity: 0.32,
+          blur: 0.9,
+        ),
+      )
+      ..add(
+        AppMapEffect(
+          point: route.pointAt(drawn),
+          color: AppColors.white,
+          radius: AppMapMotionSpec.cometCore,
+          fillOpacity: 1,
+          strokeWidth: 2.5,
+          strokeOpacity: 1,
+          strokeColor: color,
+        ),
+      );
   }
 
   void _addTraveller(List<AppMapEffect> effects, _Route route, double time) {
@@ -350,22 +364,26 @@ class AppMapMotion {
         // Fades in at the start, out at the end.
         final light = math.sin(math.pi * progress).clamp(0.0, 1.0);
         effects
-          ..add(AppMapEffect(
-            point: route.pointAt(distance),
-            color: color,
-            radius: AppMapMotionSpec.cometGlow * 0.8,
-            fillOpacity: 0.3 * light,
-            blur: 0.8,
-          ))
-          ..add(AppMapEffect(
-            point: route.pointAt(distance),
-            color: AppColors.white,
-            radius: AppMapMotionSpec.cometCore * 0.9,
-            fillOpacity: light,
-            strokeWidth: 2.5,
-            strokeOpacity: light,
-            strokeColor: color,
-          ));
+          ..add(
+            AppMapEffect(
+              point: route.pointAt(distance),
+              color: color,
+              radius: AppMapMotionSpec.cometGlow * 0.8,
+              fillOpacity: 0.3 * light,
+              blur: 0.8,
+            ),
+          )
+          ..add(
+            AppMapEffect(
+              point: route.pointAt(distance),
+              color: AppColors.white,
+              radius: AppMapMotionSpec.cometCore * 0.9,
+              fillOpacity: light,
+              strokeWidth: 2.5,
+              strokeOpacity: light,
+              strokeColor: color,
+            ),
+          );
         return;
       }
       start += AppMapMotionSpec.travelDuration + AppMapMotionSpec.travelGap;
@@ -398,10 +416,10 @@ class _MarkerMotion {
   bool get _isPin => marker.style == AppMapMarkerStyleEnum.pin;
 
   double get _duration => switch (move) {
-        _MarkerMove.rest => 0,
-        _MarkerMove.exit => AppMapMotionSpec.exitDuration,
-        _MarkerMove.enter => _isPin ? AppMapMotionSpec.dropDuration : AppMapMotionSpec.popDuration,
-      };
+    _MarkerMove.rest => 0,
+    _MarkerMove.exit => AppMapMotionSpec.exitDuration,
+    _MarkerMove.enter => _isPin ? AppMapMotionSpec.dropDuration : AppMapMotionSpec.popDuration,
+  };
 
   bool isMoving(double time) => move != _MarkerMove.rest && time < start + _duration;
 

@@ -1,7 +1,10 @@
+import 'dart:ui' as ui;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 import 'package:mekroo/app/configs/animations/app_animated_action_bar.dart';
+import 'package:mekroo/app/configs/animations/app_blur_reveal.dart';
 import 'package:mekroo/app/configs/constant/app_dimensions.dart';
 import 'package:mekroo/app/configs/constant/app_strings.dart';
 import 'package:mekroo/app/configs/theme/app_colors.dart';
@@ -31,21 +34,25 @@ class OnboardingContentView extends GetView<OnboardingController> {
             onPageChanged: (page) =>
                 controller.on(event: OnboardingEvent.pageChanged(page)),
             itemBuilder: (context, index) {
-              return Container(
-                alignment: Alignment.topCenter,
-                padding: EdgeInsets.symmetric(
-                  horizontal: AppDimensions.paddingOrMargin24.w,
-                  vertical: AppDimensions.paddingOrMargin12.h,
-                ),
-                child: Text(
-                  _titles[index].tr,
-                  textAlign: TextAlign.center,
-                  style: context.headlineMedium.copyWith(
-                    color: AppColors.primary,
-                    fontSize: AppDimensions.fontSize20.sp,
-                    fontWeight: FontWeight.w800,
-                    letterSpacing: -0.2,
-                    height: 1.35,
+              return _ParallaxTitle(
+                page: controller.pageController,
+                index: index,
+                child: Container(
+                  alignment: Alignment.topCenter,
+                  padding: EdgeInsets.symmetric(
+                    horizontal: AppDimensions.paddingOrMargin24.w,
+                    vertical: AppDimensions.paddingOrMargin12.h,
+                  ),
+                  child: Text(
+                    _titles[index].tr,
+                    textAlign: TextAlign.center,
+                    style: context.headlineMedium.copyWith(
+                      color: AppColors.primary,
+                      fontSize: AppDimensions.fontSize20.sp,
+                      fontWeight: FontWeight.w800,
+                      letterSpacing: -0.2,
+                      height: 1.35,
+                    ),
                   ),
                 ),
               );
@@ -60,30 +67,79 @@ class OnboardingContentView extends GetView<OnboardingController> {
             right: AppDimensions.paddingOrMargin24.w,
             bottom: AppDimensions.paddingOrMargin32.h,
           ),
-          child: Obx(
-            () => AppAnimatedActionBar(
-              primaryLabel: controller.state.value.isLastPage
-                  ? AppStrings.start.tr
-                  : AppStrings.next.tr,
-              primaryIcon: Icon(
-                Icons.arrow_back_rounded,
-                color: AppColors.white,
-                size: AppDimensions.iconSize20.w,
+          child: AppBlurReveal(
+            delay: const Duration(milliseconds: 1000),
+            from: const Offset(0, 24),
+            child: Obx(
+              () => AppAnimatedActionBar(
+                primaryLabel: controller.state.value.isLastPage
+                    ? AppStrings.start.tr
+                    : AppStrings.next.tr,
+                primaryIcon: Icon(
+                  Icons.arrow_back_rounded,
+                  color: AppColors.white,
+                  size: AppDimensions.iconSize20.w,
+                ),
+                onPrimaryPressed: () =>
+                    controller.on(event: OnboardingEvent.next()),
+                showSecondary: !controller.state.value.isFirstPage,
+                secondaryIcon: Icon(
+                  Icons.arrow_forward_rounded,
+                  color: AppColors.primary,
+                  size: AppDimensions.iconSize20.w,
+                ),
+                onSecondaryPressed: () =>
+                    controller.on(event: OnboardingEvent.previous()),
               ),
-              onPrimaryPressed: () =>
-                  controller.on(event: OnboardingEvent.next()),
-              showSecondary: !controller.state.value.isFirstPage,
-              secondaryIcon: Icon(
-                Icons.arrow_forward_rounded,
-                color: AppColors.primary,
-                size: AppDimensions.iconSize20.w,
-              ),
-              onSecondaryPressed: () =>
-                  controller.on(event: OnboardingEvent.previous()),
             ),
           ),
         ),
       ],
+    );
+  }
+}
+
+/// A title that follows the swipe with depth: the leaving one lags behind the
+/// page, shrinks, fades and blurs, the coming one sharpens in its place.
+/// At rest it is exactly the plain title.
+class _ParallaxTitle extends StatelessWidget {
+  final PageController page;
+  final int index;
+  final Widget child;
+
+  const _ParallaxTitle({required this.page, required this.index, required this.child});
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedBuilder(
+      animation: page,
+      // The first title also appears like text in the Claude app.
+      child: index == 0 ? AppBlurReveal(delay: const Duration(milliseconds: 700), child: child) : child,
+      builder: (context, child) {
+        final current = page.hasClients && page.position.haveDimensions ? page.page ?? 0 : 0.0;
+        final delta = (current - index).clamp(-1.0, 1.0);
+        final distance = delta.abs();
+
+        final isRtl = Directionality.of(context) == TextDirection.rtl;
+        final width = MediaQuery.sizeOf(context).width;
+        final blur = distance * 6;
+
+        return Opacity(
+          opacity: (1 - distance * 1.2).clamp(0.0, 1.0),
+          child: Transform.translate(
+            // Moves back 35% of the swipe: the text lags behind the page.
+            offset: Offset((isRtl ? -1 : 1) * delta * width * 0.35, 0),
+            child: Transform.scale(
+              scale: 1 - distance * 0.08,
+              child: ImageFiltered(
+                enabled: blur > 0.2,
+                imageFilter: ui.ImageFilter.blur(sigmaX: blur, sigmaY: blur),
+                child: child,
+              ),
+            ),
+          ),
+        );
+      },
     );
   }
 }

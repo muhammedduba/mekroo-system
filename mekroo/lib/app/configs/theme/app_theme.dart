@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:mekroo/app/configs/animations/app_page_transitions.dart';
 import 'app_colors.dart';
 import 'app_widget_styles.dart';
 
@@ -23,6 +24,7 @@ abstract class AppTheme {
         cardTheme: AppWidgetStyles.cardLightTheme,
         appBarTheme: AppWidgetStyles.appBarLightTheme,
         dividerColor: AppColors.dividerLight,
+        pageTransitionsTheme: _pageTransitions,
       );
 
   static ThemeData get darkTheme => ThemeData(
@@ -45,5 +47,18 @@ abstract class AppTheme {
         cardTheme: AppWidgetStyles.cardDarkTheme,
         appBarTheme: AppWidgetStyles.appBarDarkTheme,
         dividerColor: AppColors.dividerDark,
+        pageTransitionsTheme: _pageTransitions,
       );
+
+  /// Same smooth, iOS-like push on every platform.
+  static const PageTransitionsTheme _pageTransitions = PageTransitionsTheme(
+    builders: {
+      TargetPlatform.android: AppPageTransitionsBuilder(),
+      TargetPlatform.iOS: AppPageTransitionsBuilder(),
+      TargetPlatform.macOS: AppPageTransitionsBuilder(),
+      TargetPlatform.windows: AppPageTransitionsBuilder(),
+      TargetPlatform.linux: AppPageTransitionsBuilder(),
+      TargetPlatform.fuchsia: AppPageTransitionsBuilder(),
+    },
+  );
 }

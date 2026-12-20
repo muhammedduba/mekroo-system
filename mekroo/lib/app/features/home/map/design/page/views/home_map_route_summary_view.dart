@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'package:mekroo/app/configs/animations/app_count_up.dart';
 import 'package:mekroo/app/configs/animations/app_size_fade.dart';
 import 'package:mekroo/app/configs/constant/app_constants.dart';
 import 'package:mekroo/app/configs/constant/app_dimensions.dart';
@@ -106,7 +107,8 @@ class _RouteTime extends StatelessWidget {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text('$minutes', style: style),
+        // Counts up to the trip time when a route arrives
+        AppCountUpText(minutes, style: style),
         Text(
           AppStrings.minutes.tr,
           style: style.copyWith(fontSize: AppDimensions.fontSize12.sp, fontWeight: FontWeight.w500),

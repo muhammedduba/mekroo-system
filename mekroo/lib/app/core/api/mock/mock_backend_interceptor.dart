@@ -57,11 +57,7 @@ class MockBackendInterceptor extends Interceptor {
 
       if (governorate.group(2) == 'lines') return backend.lines(key);
       final query = options.queryParameters;
-      return backend.places(
-        key,
-        search: '${query['search'] ?? ''}',
-        popular: '${query['popular']}' == 'true',
-      );
+      return backend.places(key, search: '${query['search'] ?? ''}', popular: '${query['popular']}' == 'true');
     }
 
     if (path.endsWith(AppUrls.routePlan) && options.method == 'POST') {
@@ -75,7 +71,8 @@ class MockBackendInterceptor extends Interceptor {
     return null;
   }
 
-  static LatLng _point(Map<String, dynamic> json) => LatLng((json['lat'] as num).toDouble(), (json['lng'] as num).toDouble());
+  static LatLng _point(Map<String, dynamic> json) =>
+      LatLng((json['lat'] as num).toDouble(), (json['lng'] as num).toDouble());
 
   static Response<dynamic> _response(RequestOptions options, int status, Map<String, dynamic> body) {
     return Response(requestOptions: options, statusCode: status, data: body);

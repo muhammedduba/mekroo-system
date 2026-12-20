@@ -13,6 +13,22 @@ class AppMapPinLayout extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Falls onto the map and bounces once when it appears.
+    return TweenAnimationBuilder<double>(
+      tween: Tween(begin: 0, end: 1),
+      duration: const Duration(milliseconds: AppConstants.duration800),
+      builder: (context, value, child) {
+        final fall = Curves.bounceOut.transform(value);
+        return Transform.translate(
+          offset: Offset(0, -size * 0.9 * (1 - fall)),
+          child: Opacity(opacity: (value * 5).clamp(0.0, 1.0), child: child),
+        );
+      },
+      child: _icon(),
+    );
+  }
+
+  Widget _icon() {
     return Icon(
       Icons.location_on_rounded,
       size: size,

@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'package:mekroo/app/configs/animations/app_blur_reveal.dart';
+import 'package:mekroo/app/configs/animations/app_spring_in.dart';
 import 'package:mekroo/app/configs/constant/app_assets.dart';
 import 'package:mekroo/app/configs/constant/app_constants.dart';
 import 'package:mekroo/app/configs/constant/app_dimensions.dart';
@@ -23,20 +25,30 @@ class InfoDetailsAboutView extends GetView<InfoDetailsController> {
         Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Image.asset(AppAssets.syriaFlag, height: symbolHeight, fit: BoxFit.contain),
+            AppSpringIn(
+              delay: const Duration(milliseconds: 200),
+              child: Image.asset(AppAssets.syriaFlag, height: symbolHeight, fit: BoxFit.contain),
+            ),
             SizedBox(width: AppDimensions.paddingOrMargin40.w),
-            Image.asset(AppAssets.syriaEmblem, height: symbolHeight, fit: BoxFit.contain),
+            AppSpringIn(
+              index: 1,
+              delay: const Duration(milliseconds: 200),
+              child: Image.asset(AppAssets.syriaEmblem, height: symbolHeight, fit: BoxFit.contain),
+            ),
           ],
         ),
         SizedBox(height: AppDimensions.paddingOrMargin20.h),
-        Text(
-          AppStrings.aboutProject.tr,
-          textAlign: TextAlign.center,
-          style: context.bodyMedium.copyWith(
-            fontSize: AppDimensions.fontSize13.sp,
-            fontWeight: FontWeight.w500,
-            color: AppColors.primary,
-            height: 1.8,
+        AppBlurReveal(
+          delay: const Duration(milliseconds: 300),
+          child: Text(
+            AppStrings.aboutProject.tr,
+            textAlign: TextAlign.center,
+            style: context.bodyMedium.copyWith(
+              fontSize: AppDimensions.fontSize13.sp,
+              fontWeight: FontWeight.w500,
+              color: AppColors.primary,
+              height: 1.8,
+            ),
           ),
         ),
         SizedBox(height: AppDimensions.paddingOrMargin16.h),
