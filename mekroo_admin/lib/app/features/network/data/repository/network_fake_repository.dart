@@ -12,8 +12,9 @@ import 'package:mekroo_admin/app/features/network/data/models/network_snapshot_m
 import 'network_repository.dart';
 import 'network_validator.dart';
 
-// TODO(backend): replace with [NetworkApiRepository] once /api/network is deployed
-//  and swap the registration in AppBindingsServices. Everything below lives in memory for the session.
+/// Test double of the server (the app itself uses `NetworkApiRepository`, answered by the in-app mock
+/// server until /api/network is deployed). Everything lives in memory.
+///
 /// In-browser stand-in for the original server (`route.ts`).
 ///
 /// Starts empty (no saved network, revision 0), validates saves with the server rules and keeps the

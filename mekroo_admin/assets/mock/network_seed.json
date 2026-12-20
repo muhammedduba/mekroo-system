@@ -1,0 +1,5974 @@
+{
+ "revision": 1,
+ "data": {
+  "cities": [
+   {
+    "id": "aleppo",
+    "name": "حلب",
+    "lat": 36.2021,
+    "lng": 37.1343
+   },
+   {
+    "id": "damascus",
+    "name": "دمشق",
+    "lat": 33.5138,
+    "lng": 36.2765
+   },
+   {
+    "id": "rifDimashq",
+    "name": "ريف دمشق",
+    "lat": 33.5711,
+    "lng": 36.4028
+   },
+   {
+    "id": "homs",
+    "name": "حمص",
+    "lat": 34.7324,
+    "lng": 36.7137
+   },
+   {
+    "id": "hama",
+    "name": "حماة",
+    "lat": 35.1318,
+    "lng": 36.7578
+   },
+   {
+    "id": "latakia",
+    "name": "اللاذقية",
+    "lat": 35.5317,
+    "lng": 35.7901
+   },
+   {
+    "id": "tartus",
+    "name": "طرطوس",
+    "lat": 34.889,
+    "lng": 35.8866
+   },
+   {
+    "id": "idlib",
+    "name": "إدلب",
+    "lat": 35.9306,
+    "lng": 36.6339
+   },
+   {
+    "id": "daraa",
+    "name": "درعا",
+    "lat": 32.6189,
+    "lng": 36.1021
+   },
+   {
+    "id": "asSuwayda",
+    "name": "السويداء",
+    "lat": 32.709,
+    "lng": 36.5695
+   },
+   {
+    "id": "quneitra",
+    "name": "القنيطرة",
+    "lat": 33.1256,
+    "lng": 35.8243
+   },
+   {
+    "id": "deirEzZor",
+    "name": "دير الزور",
+    "lat": 35.3359,
+    "lng": 40.1408
+   },
+   {
+    "id": "raqqa",
+    "name": "الرقة",
+    "lat": 35.9594,
+    "lng": 39.0079
+   },
+   {
+    "id": "alHasakah",
+    "name": "الحسكة",
+    "lat": 36.5024,
+    "lng": 40.7477
+   }
+  ],
+  "routes": [
+   {
+    "id": "aleppo_line_1",
+    "cityId": "aleppo",
+    "name": "الجميلية - الحمدانية",
+    "code": "AL/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "aleppo_line_1_p0",
+      "name": "الجميلية",
+      "lat": 36.213918,
+      "lng": 37.173099,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_1_p1",
+      "name": "العزيزية",
+      "lat": 36.209799,
+      "lng": 37.159574,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_1_p2",
+      "name": "السليمانية",
+      "lat": 36.20627,
+      "lng": 37.147991,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_1_p3",
+      "name": "ساحة سعد الله الجابري",
+      "lat": 36.2021,
+      "lng": 37.1343,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_1_p4",
+      "name": "الشهباء",
+      "lat": 36.197767,
+      "lng": 37.120076,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_1_p5",
+      "name": "حلب الجديدة",
+      "lat": 36.194045,
+      "lng": 37.107856,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_1_p6",
+      "name": "الحمدانية",
+      "lat": 36.190069,
+      "lng": 37.094802,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "aleppo_line_2",
+    "cityId": "aleppo",
+    "name": "الفرقان - سيف الدولة",
+    "code": "AL/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "aleppo_line_2_p0",
+      "name": "الفرقان",
+      "lat": 36.238976,
+      "lng": 37.144966,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_2_p1",
+      "name": "السبيل",
+      "lat": 36.227093,
+      "lng": 37.141529,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_2_p2",
+      "name": "الموكامبو",
+      "lat": 36.213181,
+      "lng": 37.137505,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_2_p3",
+      "name": "ساحة سعد الله الجابري",
+      "lat": 36.2021,
+      "lng": 37.1343,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_2_p4",
+      "name": "الأعظمية",
+      "lat": 36.190912,
+      "lng": 37.131064,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_2_p5",
+      "name": "صلاح الدين",
+      "lat": 36.178539,
+      "lng": 37.127485,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_2_p6",
+      "name": "سيف الدولة",
+      "lat": 36.169806,
+      "lng": 37.124959,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "aleppo_line_3",
+    "cityId": "aleppo",
+    "name": "باب الفرج - الميدان",
+    "code": "AL/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "aleppo_line_3_p0",
+      "name": "باب الفرج",
+      "lat": 36.226107,
+      "lng": 37.105651,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_3_p1",
+      "name": "القلعة",
+      "lat": 36.219546,
+      "lng": 37.113481,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_3_p2",
+      "name": "جامعة حلب",
+      "lat": 36.210754,
+      "lng": 37.123973,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_3_p3",
+      "name": "ساحة سعد الله الجابري",
+      "lat": 36.2021,
+      "lng": 37.1343,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_3_p4",
+      "name": "الأشرفية",
+      "lat": 36.192663,
+      "lng": 37.145561,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_3_p5",
+      "name": "الشيخ مقصود",
+      "lat": 36.186356,
+      "lng": 37.153088,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_3_p6",
+      "name": "الميدان",
+      "lat": 36.176454,
+      "lng": 37.164905,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "aleppo_line_4",
+    "cityId": "aleppo",
+    "name": "حلب الجديدة - الإذاعة",
+    "code": "AL/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "aleppo_line_4_p0",
+      "name": "حلب الجديدة",
+      "lat": 36.194045,
+      "lng": 37.107856,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_4_p1",
+      "name": "صلاح الدين",
+      "lat": 36.178539,
+      "lng": 37.127485,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_4_p2",
+      "name": "الشيخ مقصود",
+      "lat": 36.186356,
+      "lng": 37.153088,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_4_p3",
+      "name": "العزيزية",
+      "lat": 36.209799,
+      "lng": 37.159574,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_4_p4",
+      "name": "السبيل",
+      "lat": 36.227093,
+      "lng": 37.141529,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_4_p5",
+      "name": "القلعة",
+      "lat": 36.219546,
+      "lng": 37.113481,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_4_p6",
+      "name": "الإذاعة",
+      "lat": 36.203729,
+      "lng": 37.097177,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "aleppo_line_5",
+    "cityId": "aleppo",
+    "name": "الحمدانية - سيف الدولة",
+    "code": "AL/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "aleppo_line_5_p0",
+      "name": "الحمدانية",
+      "lat": 36.190069,
+      "lng": 37.094802,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_5_p1",
+      "name": "دوار الحمدانية",
+      "lat": 36.185305,
+      "lng": 37.096726,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_5_p2",
+      "name": "مدخل الحمدانية",
+      "lat": 36.180386,
+      "lng": 37.100264,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_5_p3",
+      "name": "جسر الحمدانية",
+      "lat": 36.175948,
+      "lng": 37.105485,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_5_p4",
+      "name": "دوار سيف الدولة",
+      "lat": 36.172579,
+      "lng": 37.111884,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_5_p5",
+      "name": "مدخل سيف الدولة",
+      "lat": 36.170581,
+      "lng": 37.11864,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_5_p6",
+      "name": "سيف الدولة",
+      "lat": 36.169806,
+      "lng": 37.124959,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "aleppo_line_6",
+    "cityId": "aleppo",
+    "name": "الميدان - الجميلية",
+    "code": "AL/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "aleppo_line_6_p0",
+      "name": "الميدان",
+      "lat": 36.176454,
+      "lng": 37.164905,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_6_p1",
+      "name": "دوار الميدان",
+      "lat": 36.180952,
+      "lng": 37.169148,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_6_p2",
+      "name": "مدخل الميدان",
+      "lat": 36.186891,
+      "lng": 37.172833,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_6_p3",
+      "name": "دوار الجميلية",
+      "lat": 36.193941,
+      "lng": 37.175248,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_6_p4",
+      "name": "مدخل الجميلية",
+      "lat": 36.201326,
+      "lng": 37.17599,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_6_p5",
+      "name": "جسر الجميلية",
+      "lat": 36.208176,
+      "lng": 37.175102,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_6_p6",
+      "name": "الجميلية",
+      "lat": 36.213918,
+      "lng": 37.173099,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "aleppo_line_7",
+    "cityId": "aleppo",
+    "name": "الفرقان - باب الفرج",
+    "code": "AL/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "aleppo_line_7_p0",
+      "name": "الفرقان",
+      "lat": 36.238976,
+      "lng": 37.144966,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_7_p1",
+      "name": "دوار الفرقان",
+      "lat": 36.239957,
+      "lng": 37.138784,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_7_p2",
+      "name": "مدخل الفرقان",
+      "lat": 36.239766,
+      "lng": 37.131481,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_7_p3",
+      "name": "دوار السبيل",
+      "lat": 36.238021,
+      "lng": 37.12369,
+      "stop": 1
+     },
+     {
+      "id": "aleppo_line_7_p4",
+      "name": "دوار باب الفرج",
+      "lat": 36.234808,
+      "lng": 37.116333,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_7_p5",
+      "name": "مدخل باب الفرج",
+      "lat": 36.230605,
+      "lng": 37.110215,
+      "stop": 0.5
+     },
+     {
+      "id": "aleppo_line_7_p6",
+      "name": "باب الفرج",
+      "lat": 36.226107,
+      "lng": 37.105651,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "damascus_line_1",
+    "cityId": "damascus",
+    "name": "البرامكة - الشعلان",
+    "code": "DM/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "damascus_line_1_p0",
+      "name": "البرامكة",
+      "lat": 33.527113,
+      "lng": 36.319456,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_1_p1",
+      "name": "المزة",
+      "lat": 33.522183,
+      "lng": 36.303546,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_1_p2",
+      "name": "كفرسوسة",
+      "lat": 33.517736,
+      "lng": 36.289201,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_1_p3",
+      "name": "ساحة المرجة",
+      "lat": 33.5138,
+      "lng": 36.2765,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_1_p4",
+      "name": "المالكي",
+      "lat": 33.509209,
+      "lng": 36.261687,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_1_p5",
+      "name": "أبو رمانة",
+      "lat": 33.505637,
+      "lng": 36.250162,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_1_p6",
+      "name": "الشعلان",
+      "lat": 33.500394,
+      "lng": 36.233246,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "damascus_line_2",
+    "cityId": "damascus",
+    "name": "ساحة الأمويين - المهاجرين",
+    "code": "DM/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "damascus_line_2_p0",
+      "name": "ساحة الأمويين",
+      "lat": 33.5516,
+      "lng": 36.28457,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_2_p1",
+      "name": "الحميدية",
+      "lat": 33.539387,
+      "lng": 36.281962,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_2_p2",
+      "name": "باب توما",
+      "lat": 33.52664,
+      "lng": 36.279241,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_2_p3",
+      "name": "ساحة المرجة",
+      "lat": 33.5138,
+      "lng": 36.2765,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_2_p4",
+      "name": "القصاع",
+      "lat": 33.503128,
+      "lng": 36.274222,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_2_p5",
+      "name": "ركن الدين",
+      "lat": 33.490014,
+      "lng": 36.271422,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_2_p6",
+      "name": "المهاجرين",
+      "lat": 33.477073,
+      "lng": 36.268659,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "damascus_line_3",
+    "cityId": "damascus",
+    "name": "الميدان - العباسيين",
+    "code": "DM/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "damascus_line_3_p0",
+      "name": "الميدان",
+      "lat": 33.535193,
+      "lng": 36.238652,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_3_p1",
+      "name": "الزاهرة",
+      "lat": 33.525973,
+      "lng": 36.254964,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_3_p2",
+      "name": "باب مصلى",
+      "lat": 33.520456,
+      "lng": 36.264725,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_3_p3",
+      "name": "ساحة المرجة",
+      "lat": 33.5138,
+      "lng": 36.2765,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_3_p4",
+      "name": "جسر الرئيس",
+      "lat": 33.506693,
+      "lng": 36.289074,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_3_p5",
+      "name": "الشيخ سعد",
+      "lat": 33.500984,
+      "lng": 36.299174,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_3_p6",
+      "name": "العباسيين",
+      "lat": 33.494819,
+      "lng": 36.31008,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "damascus_line_4",
+    "cityId": "damascus",
+    "name": "أبو رمانة - برزة",
+    "code": "DM/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "damascus_line_4_p0",
+      "name": "أبو رمانة",
+      "lat": 33.505637,
+      "lng": 36.250162,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_4_p1",
+      "name": "ركن الدين",
+      "lat": 33.490014,
+      "lng": 36.271422,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_4_p2",
+      "name": "الشيخ سعد",
+      "lat": 33.500984,
+      "lng": 36.299174,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_4_p3",
+      "name": "المزة",
+      "lat": 33.522183,
+      "lng": 36.303546,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_4_p4",
+      "name": "الحميدية",
+      "lat": 33.539387,
+      "lng": 36.281962,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_4_p5",
+      "name": "الزاهرة",
+      "lat": 33.525973,
+      "lng": 36.254964,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_4_p6",
+      "name": "برزة",
+      "lat": 33.515283,
+      "lng": 36.240562,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "damascus_line_5",
+    "cityId": "damascus",
+    "name": "الشعلان - المهاجرين",
+    "code": "DM/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "damascus_line_5_p0",
+      "name": "الشعلان",
+      "lat": 33.500394,
+      "lng": 36.233246,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_5_p1",
+      "name": "دوار الشعلان",
+      "lat": 33.494951,
+      "lng": 36.235787,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_5_p2",
+      "name": "مدخل الشعلان",
+      "lat": 33.489319,
+      "lng": 36.240148,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_5_p3",
+      "name": "جسر الشعلان",
+      "lat": 33.484222,
+      "lng": 36.246354,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_5_p4",
+      "name": "دوار المهاجرين",
+      "lat": 33.480333,
+      "lng": 36.253792,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_5_p5",
+      "name": "مدخل المهاجرين",
+      "lat": 33.478004,
+      "lng": 36.26152,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_5_p6",
+      "name": "المهاجرين",
+      "lat": 33.477073,
+      "lng": 36.268659,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "damascus_line_6",
+    "cityId": "damascus",
+    "name": "العباسيين - البرامكة",
+    "code": "DM/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "damascus_line_6_p0",
+      "name": "العباسيين",
+      "lat": 33.494819,
+      "lng": 36.31008,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_6_p1",
+      "name": "دوار العباسيين",
+      "lat": 33.498977,
+      "lng": 36.314806,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_6_p2",
+      "name": "مدخل العباسيين",
+      "lat": 33.504303,
+      "lng": 36.318927,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_6_p3",
+      "name": "دوار البرامكة",
+      "lat": 33.510456,
+      "lng": 36.321656,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_6_p4",
+      "name": "مدخل البرامكة",
+      "lat": 33.516746,
+      "lng": 36.32254,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_6_p5",
+      "name": "جسر البرامكة",
+      "lat": 33.522444,
+      "lng": 36.321619,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_6_p6",
+      "name": "البرامكة",
+      "lat": 33.527113,
+      "lng": 36.319456,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "damascus_line_7",
+    "cityId": "damascus",
+    "name": "ساحة الأمويين - الميدان",
+    "code": "DM/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "damascus_line_7_p0",
+      "name": "ساحة الأمويين",
+      "lat": 33.5516,
+      "lng": 36.28457,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_7_p1",
+      "name": "دوار الحميدية",
+      "lat": 33.552021,
+      "lng": 36.276955,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_7_p2",
+      "name": "مدخل الحميدية",
+      "lat": 33.551171,
+      "lng": 36.268136,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_7_p3",
+      "name": "دوار الزاهرة",
+      "lat": 33.548724,
+      "lng": 36.258931,
+      "stop": 1
+     },
+     {
+      "id": "damascus_line_7_p4",
+      "name": "دوار الميدان",
+      "lat": 33.544849,
+      "lng": 36.250444,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_7_p5",
+      "name": "مدخل الميدان",
+      "lat": 33.540099,
+      "lng": 36.243587,
+      "stop": 0.5
+     },
+     {
+      "id": "damascus_line_7_p6",
+      "name": "الميدان",
+      "lat": 33.535193,
+      "lng": 36.238652,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "rifDimashq_line_1",
+    "cityId": "rifDimashq",
+    "name": "حرستا - مديرا",
+    "code": "RD/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "rifDimashq_line_1_p0",
+      "name": "حرستا",
+      "lat": 33.601906,
+      "lng": 36.436939,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_1_p1",
+      "name": "عربين",
+      "lat": 33.589453,
+      "lng": 36.423139,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_1_p2",
+      "name": "زملكا",
+      "lat": 33.581589,
+      "lng": 36.414424,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_1_p3",
+      "name": "دوما",
+      "lat": 33.5711,
+      "lng": 36.4028,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_1_p4",
+      "name": "جرمانا",
+      "lat": 33.561916,
+      "lng": 36.392622,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_1_p5",
+      "name": "مسرابا",
+      "lat": 33.553495,
+      "lng": 36.383291,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_1_p6",
+      "name": "مديرا",
+      "lat": 33.539408,
+      "lng": 36.36768,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "rifDimashq_line_2",
+    "cityId": "rifDimashq",
+    "name": "سقبا - الشيفونية",
+    "code": "RD/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "rifDimashq_line_2_p0",
+      "name": "سقبا",
+      "lat": 33.604219,
+      "lng": 36.386536,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_2_p1",
+      "name": "حمورية",
+      "lat": 33.597793,
+      "lng": 36.389692,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_2_p2",
+      "name": "كفربطنا",
+      "lat": 33.584033,
+      "lng": 36.396449,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_2_p3",
+      "name": "دوما",
+      "lat": 33.5711,
+      "lng": 36.4028,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_2_p4",
+      "name": "عين ترما",
+      "lat": 33.559208,
+      "lng": 36.40864,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_2_p5",
+      "name": "المليحة",
+      "lat": 33.54718,
+      "lng": 36.414547,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_2_p6",
+      "name": "الشيفونية",
+      "lat": 33.536605,
+      "lng": 36.41974,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "rifDimashq_line_3",
+    "cityId": "rifDimashq",
+    "name": "حزة - تل كردي",
+    "code": "RD/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "rifDimashq_line_3_p0",
+      "name": "حزة",
+      "lat": 33.579453,
+      "lng": 36.358565,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_3_p1",
+      "name": "جسرين",
+      "lat": 33.57699,
+      "lng": 36.371609,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_3_p2",
+      "name": "عدرا",
+      "lat": 33.574246,
+      "lng": 36.386141,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_3_p3",
+      "name": "دوما",
+      "lat": 33.5711,
+      "lng": 36.4028,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_3_p4",
+      "name": "النشابية",
+      "lat": 33.5683,
+      "lng": 36.417628,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_3_p5",
+      "name": "الضمير",
+      "lat": 33.565233,
+      "lng": 36.433871,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_3_p6",
+      "name": "تل كردي",
+      "lat": 33.562085,
+      "lng": 36.450544,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "rifDimashq_line_4",
+    "cityId": "rifDimashq",
+    "name": "مسرابا - بيت سوا",
+    "code": "RD/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "rifDimashq_line_4_p0",
+      "name": "مسرابا",
+      "lat": 33.553495,
+      "lng": 36.383291,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_4_p1",
+      "name": "المليحة",
+      "lat": 33.54718,
+      "lng": 36.414547,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_4_p2",
+      "name": "الضمير",
+      "lat": 33.565233,
+      "lng": 36.433871,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_4_p3",
+      "name": "عربين",
+      "lat": 33.589453,
+      "lng": 36.423139,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_4_p4",
+      "name": "حمورية",
+      "lat": 33.597793,
+      "lng": 36.389692,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_4_p5",
+      "name": "جسرين",
+      "lat": 33.57699,
+      "lng": 36.371609,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_4_p6",
+      "name": "بيت سوا",
+      "lat": 33.558733,
+      "lng": 36.36608,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "rifDimashq_line_5",
+    "cityId": "rifDimashq",
+    "name": "مديرا - الشيفونية",
+    "code": "RD/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "rifDimashq_line_5_p0",
+      "name": "مديرا",
+      "lat": 33.539408,
+      "lng": 36.36768,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_5_p1",
+      "name": "دوار مديرا",
+      "lat": 33.536047,
+      "lng": 36.373977,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_5_p2",
+      "name": "مدخل مديرا",
+      "lat": 33.533388,
+      "lng": 36.382264,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_5_p3",
+      "name": "دوار مسرابا",
+      "lat": 33.53205,
+      "lng": 36.392074,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_5_p4",
+      "name": "دوار الشيفونية",
+      "lat": 33.532308,
+      "lng": 36.402322,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_5_p5",
+      "name": "مدخل الشيفونية",
+      "lat": 33.53401,
+      "lng": 36.411807,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_5_p6",
+      "name": "الشيفونية",
+      "lat": 33.536605,
+      "lng": 36.41974,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "rifDimashq_line_6",
+    "cityId": "rifDimashq",
+    "name": "تل كردي - حرستا",
+    "code": "RD/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "rifDimashq_line_6_p0",
+      "name": "تل كردي",
+      "lat": 33.562085,
+      "lng": 36.450544,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_6_p1",
+      "name": "دوار تل كردي",
+      "lat": 33.568508,
+      "lng": 36.452369,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_6_p2",
+      "name": "مدخل تل كردي",
+      "lat": 33.576023,
+      "lng": 36.452745,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_6_p3",
+      "name": "جسر تل كردي",
+      "lat": 33.583957,
+      "lng": 36.451111,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_6_p4",
+      "name": "دوار حرستا",
+      "lat": 33.591365,
+      "lng": 36.447503,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_6_p5",
+      "name": "مدخل حرستا",
+      "lat": 33.597444,
+      "lng": 36.442483,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_6_p6",
+      "name": "حرستا",
+      "lat": 33.601906,
+      "lng": 36.436939,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "rifDimashq_line_7",
+    "cityId": "rifDimashq",
+    "name": "سقبا - حزة",
+    "code": "RD/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "rifDimashq_line_7_p0",
+      "name": "سقبا",
+      "lat": 33.604219,
+      "lng": 36.386536,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_7_p1",
+      "name": "دوار سقبا",
+      "lat": 33.602701,
+      "lng": 36.379991,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_7_p2",
+      "name": "مدخل سقبا",
+      "lat": 33.59984,
+      "lng": 36.373224,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_7_p3",
+      "name": "دوار حزة",
+      "lat": 33.595568,
+      "lng": 36.367106,
+      "stop": 1
+     },
+     {
+      "id": "rifDimashq_line_7_p4",
+      "name": "مدخل حزة",
+      "lat": 33.590297,
+      "lng": 36.362447,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_7_p5",
+      "name": "جسر حزة",
+      "lat": 33.584704,
+      "lng": 36.359665,
+      "stop": 0.5
+     },
+     {
+      "id": "rifDimashq_line_7_p6",
+      "name": "حزة",
+      "lat": 33.579453,
+      "lng": 36.358565,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "homs_line_1",
+    "cityId": "homs",
+    "name": "الإنشاءات - باب تدمر",
+    "code": "HS/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "homs_line_1_p0",
+      "name": "الإنشاءات",
+      "lat": 34.751756,
+      "lng": 36.741752,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_1_p1",
+      "name": "الحمراء",
+      "lat": 34.744207,
+      "lng": 36.730811,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_1_p2",
+      "name": "الغوطة",
+      "lat": 34.739232,
+      "lng": 36.723602,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_1_p3",
+      "name": "الساعة الجديدة",
+      "lat": 34.7324,
+      "lng": 36.7137,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_1_p4",
+      "name": "الوعر",
+      "lat": 34.726252,
+      "lng": 36.70479,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_1_p5",
+      "name": "باب السباع",
+      "lat": 34.718132,
+      "lng": 36.693022,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_1_p6",
+      "name": "باب تدمر",
+      "lat": 34.712427,
+      "lng": 36.684754,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "homs_line_2",
+    "cityId": "homs",
+    "name": "الخالدية - الملعب البلدي",
+    "code": "HS/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "homs_line_2_p0",
+      "name": "الخالدية",
+      "lat": 34.758851,
+      "lng": 36.702797,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_2_p1",
+      "name": "عكرمة",
+      "lat": 34.75094,
+      "lng": 36.706058,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_2_p2",
+      "name": "الزهراء",
+      "lat": 34.741229,
+      "lng": 36.710061,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_2_p3",
+      "name": "الساعة الجديدة",
+      "lat": 34.7324,
+      "lng": 36.7137,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_2_p4",
+      "name": "النزهة",
+      "lat": 34.722011,
+      "lng": 36.717982,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_2_p5",
+      "name": "كرم الشامي",
+      "lat": 34.713922,
+      "lng": 36.721316,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_2_p6",
+      "name": "الملعب البلدي",
+      "lat": 34.70492,
+      "lng": 36.725027,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "homs_line_3",
+    "cityId": "homs",
+    "name": "الدبلان - القصور",
+    "code": "HS/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "homs_line_3_p0",
+      "name": "الدبلان",
+      "lat": 34.7424,
+      "lng": 36.67922,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_3_p1",
+      "name": "جامع خالد بن الوليد",
+      "lat": 34.739044,
+      "lng": 36.690791,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_3_p2",
+      "name": "جامعة البعث",
+      "lat": 34.73601,
+      "lng": 36.701254,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_3_p3",
+      "name": "الساعة الجديدة",
+      "lat": 34.7324,
+      "lng": 36.7137,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_3_p4",
+      "name": "كرم اللوز",
+      "lat": 34.728958,
+      "lng": 36.725567,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_3_p5",
+      "name": "الأرمن",
+      "lat": 34.725807,
+      "lng": 36.736433,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_3_p6",
+      "name": "القصور",
+      "lat": 34.722263,
+      "lng": 36.748652,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "homs_line_4",
+    "cityId": "homs",
+    "name": "باب السباع - المحطة",
+    "code": "HS/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "homs_line_4_p0",
+      "name": "باب السباع",
+      "lat": 34.718132,
+      "lng": 36.693022,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_4_p1",
+      "name": "كرم الشامي",
+      "lat": 34.713922,
+      "lng": 36.721316,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_4_p2",
+      "name": "الأرمن",
+      "lat": 34.725807,
+      "lng": 36.736433,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_4_p3",
+      "name": "الحمراء",
+      "lat": 34.744207,
+      "lng": 36.730811,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_4_p4",
+      "name": "عكرمة",
+      "lat": 34.75094,
+      "lng": 36.706058,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_4_p5",
+      "name": "جامع خالد بن الوليد",
+      "lat": 34.739044,
+      "lng": 36.690791,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_4_p6",
+      "name": "المحطة",
+      "lat": 34.725993,
+      "lng": 36.683667,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "homs_line_5",
+    "cityId": "homs",
+    "name": "باب تدمر - الملعب البلدي",
+    "code": "HS/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "homs_line_5_p0",
+      "name": "باب تدمر",
+      "lat": 34.712427,
+      "lng": 36.684754,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_5_p1",
+      "name": "دوار باب تدمر",
+      "lat": 34.709266,
+      "lng": 36.689465,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_5_p2",
+      "name": "دوار باب السباع",
+      "lat": 34.706421,
+      "lng": 36.695759,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_5_p3",
+      "name": "مدخل باب السباع",
+      "lat": 34.704403,
+      "lng": 36.703305,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_5_p4",
+      "name": "دوار الملعب البلدي",
+      "lat": 34.703529,
+      "lng": 36.711276,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_5_p5",
+      "name": "مدخل الملعب البلدي",
+      "lat": 34.703811,
+      "lng": 36.71873,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_5_p6",
+      "name": "الملعب البلدي",
+      "lat": 34.70492,
+      "lng": 36.725027,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "homs_line_6",
+    "cityId": "homs",
+    "name": "القصور - الإنشاءات",
+    "code": "HS/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "homs_line_6_p0",
+      "name": "القصور",
+      "lat": 34.722263,
+      "lng": 36.748652,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_6_p1",
+      "name": "دوار القصور",
+      "lat": 34.726709,
+      "lng": 36.750544,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_6_p2",
+      "name": "مدخل القصور",
+      "lat": 34.732046,
+      "lng": 36.751442,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_6_p3",
+      "name": "جسر القصور",
+      "lat": 34.737839,
+      "lng": 36.750872,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_6_p4",
+      "name": "دوار الإنشاءات",
+      "lat": 34.74341,
+      "lng": 36.748783,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_6_p5",
+      "name": "مدخل الإنشاءات",
+      "lat": 34.74814,
+      "lng": 36.74553,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_6_p6",
+      "name": "الإنشاءات",
+      "lat": 34.751756,
+      "lng": 36.741752,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "homs_line_7",
+    "cityId": "homs",
+    "name": "الخالدية - الدبلان",
+    "code": "HS/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "homs_line_7_p0",
+      "name": "الخالدية",
+      "lat": 34.758851,
+      "lng": 36.702797,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_7_p1",
+      "name": "دوار الخالدية",
+      "lat": 34.758243,
+      "lng": 36.697533,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_7_p2",
+      "name": "مدخل الخالدية",
+      "lat": 34.756636,
+      "lng": 36.692013,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_7_p3",
+      "name": "دوار الدبلان",
+      "lat": 34.753906,
+      "lng": 36.686924,
+      "stop": 1
+     },
+     {
+      "id": "homs_line_7_p4",
+      "name": "مدخل الدبلان",
+      "lat": 34.750297,
+      "lng": 36.682929,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_7_p5",
+      "name": "جسر الدبلان",
+      "lat": 34.746289,
+      "lng": 36.6804,
+      "stop": 0.5
+     },
+     {
+      "id": "homs_line_7_p6",
+      "name": "الدبلان",
+      "lat": 34.7424,
+      "lng": 36.67922,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "hama_line_1",
+    "cityId": "hama",
+    "name": "النواعير - طريق حلب",
+    "code": "HM/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "hama_line_1_p0",
+      "name": "النواعير",
+      "lat": 35.140376,
+      "lng": 36.78761,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_1_p1",
+      "name": "الحاضر",
+      "lat": 35.13763,
+      "lng": 36.778064,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_1_p2",
+      "name": "القصور",
+      "lat": 35.134589,
+      "lng": 36.767494,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_1_p3",
+      "name": "ساحة العاصي",
+      "lat": 35.1318,
+      "lng": 36.7578,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_1_p4",
+      "name": "الشريعة",
+      "lat": 35.128633,
+      "lng": 36.746792,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_1_p5",
+      "name": "الأربعين",
+      "lat": 35.125445,
+      "lng": 36.73571,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_1_p6",
+      "name": "طريق حلب",
+      "lat": 35.122614,
+      "lng": 36.725869,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "hama_line_2",
+    "cityId": "hama",
+    "name": "باب طرابلس - الفيحاء",
+    "code": "HM/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "hama_line_2_p0",
+      "name": "باب طرابلس",
+      "lat": 35.157502,
+      "lng": 36.760313,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_2_p1",
+      "name": "المرابط",
+      "lat": 35.148812,
+      "lng": 36.759463,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_2_p2",
+      "name": "جنوب الملعب",
+      "lat": 35.140652,
+      "lng": 36.758665,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_2_p3",
+      "name": "ساحة العاصي",
+      "lat": 35.1318,
+      "lng": 36.7578,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_2_p4",
+      "name": "البعث",
+      "lat": 35.122351,
+      "lng": 36.756876,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_2_p5",
+      "name": "الصابونية",
+      "lat": 35.115245,
+      "lng": 36.756181,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_2_p6",
+      "name": "الفيحاء",
+      "lat": 35.103967,
+      "lng": 36.755079,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "hama_line_3",
+    "cityId": "hama",
+    "name": "العليليات - سوق الطويل",
+    "code": "HM/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "hama_line_3_p0",
+      "name": "العليليات",
+      "lat": 35.148423,
+      "lng": 36.734648,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_3_p1",
+      "name": "المحطة",
+      "lat": 35.144571,
+      "lng": 36.740014,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_3_p2",
+      "name": "المشفى الوطني",
+      "lat": 35.137911,
+      "lng": 36.749289,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_3_p3",
+      "name": "ساحة العاصي",
+      "lat": 35.1318,
+      "lng": 36.7578,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_3_p4",
+      "name": "الكراج الشمالي",
+      "lat": 35.125805,
+      "lng": 36.766149,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_3_p5",
+      "name": "دوار الجب",
+      "lat": 35.120219,
+      "lng": 36.773928,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_3_p6",
+      "name": "سوق الطويل",
+      "lat": 35.114072,
+      "lng": 36.782489,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "hama_line_4",
+    "cityId": "hama",
+    "name": "الأربعين - كازو",
+    "code": "HM/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "hama_line_4_p0",
+      "name": "الأربعين",
+      "lat": 35.125445,
+      "lng": 36.73571,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_4_p1",
+      "name": "الصابونية",
+      "lat": 35.115245,
+      "lng": 36.756181,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_4_p2",
+      "name": "دوار الجب",
+      "lat": 35.120219,
+      "lng": 36.773928,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_4_p3",
+      "name": "الحاضر",
+      "lat": 35.13763,
+      "lng": 36.778064,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_4_p4",
+      "name": "المرابط",
+      "lat": 35.148812,
+      "lng": 36.759463,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_4_p5",
+      "name": "المحطة",
+      "lat": 35.144571,
+      "lng": 36.740014,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_4_p6",
+      "name": "كازو",
+      "lat": 35.133371,
+      "lng": 36.730355,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "hama_line_5",
+    "cityId": "hama",
+    "name": "طريق حلب - الفيحاء",
+    "code": "HM/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "hama_line_5_p0",
+      "name": "طريق حلب",
+      "lat": 35.122614,
+      "lng": 36.725869,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_5_p1",
+      "name": "دوار طريق حلب",
+      "lat": 35.1184,
+      "lng": 36.728302,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_5_p2",
+      "name": "مدخل طريق حلب",
+      "lat": 35.113997,
+      "lng": 36.732146,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_5_p3",
+      "name": "دوار الأربعين",
+      "lat": 35.109959,
+      "lng": 36.737355,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_5_p4",
+      "name": "دوار الفيحاء",
+      "lat": 35.106813,
+      "lng": 36.7434,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_5_p5",
+      "name": "مدخل الفيحاء",
+      "lat": 35.10485,
+      "lng": 36.749528,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_5_p6",
+      "name": "الفيحاء",
+      "lat": 35.103967,
+      "lng": 36.755079,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "hama_line_6",
+    "cityId": "hama",
+    "name": "سوق الطويل - النواعير",
+    "code": "HM/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "hama_line_6_p0",
+      "name": "سوق الطويل",
+      "lat": 35.114072,
+      "lng": 36.782489,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_6_p1",
+      "name": "دوار الكراج الشمالي",
+      "lat": 35.117255,
+      "lng": 36.785641,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_6_p2",
+      "name": "دوار النواعير",
+      "lat": 35.121443,
+      "lng": 36.788311,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_6_p3",
+      "name": "مدخل النواعير",
+      "lat": 35.1264,
+      "lng": 36.789954,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_6_p4",
+      "name": "جسر النواعير",
+      "lat": 35.131578,
+      "lng": 36.790284,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_6_p5",
+      "name": "موقف النواعير",
+      "lat": 35.136369,
+      "lng": 36.789363,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_6_p6",
+      "name": "النواعير",
+      "lat": 35.140376,
+      "lng": 36.78761,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "hama_line_7",
+    "cityId": "hama",
+    "name": "باب طرابلس - العليليات",
+    "code": "HM/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "hama_line_7_p0",
+      "name": "باب طرابلس",
+      "lat": 35.157502,
+      "lng": 36.760313,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_7_p1",
+      "name": "دوار باب طرابلس",
+      "lat": 35.158166,
+      "lng": 36.755877,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_7_p2",
+      "name": "مدخل باب طرابلس",
+      "lat": 35.15801,
+      "lng": 36.750816,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_7_p3",
+      "name": "دوار المحطة",
+      "lat": 35.156772,
+      "lng": 36.745623,
+      "stop": 1
+     },
+     {
+      "id": "hama_line_7_p4",
+      "name": "دوار العليليات",
+      "lat": 35.154512,
+      "lng": 36.740928,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_7_p5",
+      "name": "مدخل العليليات",
+      "lat": 35.151568,
+      "lng": 36.737227,
+      "stop": 0.5
+     },
+     {
+      "id": "hama_line_7_p6",
+      "name": "العليليات",
+      "lat": 35.148423,
+      "lng": 36.734648,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "latakia_line_1",
+    "cityId": "latakia",
+    "name": "الصليبة - الأمريكان",
+    "code": "LT/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "latakia_line_1_p0",
+      "name": "الصليبة",
+      "lat": 35.555408,
+      "lng": 35.804512,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_1_p1",
+      "name": "الزراعة",
+      "lat": 35.547265,
+      "lng": 35.799562,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_1_p2",
+      "name": "الرمل الشمالي",
+      "lat": 35.540481,
+      "lng": 35.795438,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_1_p3",
+      "name": "دوار الشيخ ضاهر",
+      "lat": 35.5317,
+      "lng": 35.7901,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_1_p4",
+      "name": "الرمل الجنوبي",
+      "lat": 35.523408,
+      "lng": 35.785059,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_1_p5",
+      "name": "الكورنيش الغربي",
+      "lat": 35.515249,
+      "lng": 35.780099,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_1_p6",
+      "name": "الأمريكان",
+      "lat": 35.505359,
+      "lng": 35.774087,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "latakia_line_2",
+    "cityId": "latakia",
+    "name": "المشروع العاشر - سقوبين",
+    "code": "LT/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "latakia_line_2_p0",
+      "name": "المشروع العاشر",
+      "lat": 35.557246,
+      "lng": 35.77827,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_2_p1",
+      "name": "المشروع السابع",
+      "lat": 35.549764,
+      "lng": 35.781735,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_2_p2",
+      "name": "جامعة تشرين",
+      "lat": 35.540156,
+      "lng": 35.786184,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_2_p3",
+      "name": "دوار الشيخ ضاهر",
+      "lat": 35.5317,
+      "lng": 35.7901,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_2_p4",
+      "name": "دوار هارون",
+      "lat": 35.522907,
+      "lng": 35.794172,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_2_p5",
+      "name": "الطابيات",
+      "lat": 35.514198,
+      "lng": 35.798204,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_2_p6",
+      "name": "سقوبين",
+      "lat": 35.504507,
+      "lng": 35.802692,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "latakia_line_3",
+    "cityId": "latakia",
+    "name": "دمسرخو - المشفى الوطني",
+    "code": "LT/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "latakia_line_3_p0",
+      "name": "دمسرخو",
+      "lat": 35.532041,
+      "lng": 35.755255,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_3_p1",
+      "name": "الشاطئ الأزرق",
+      "lat": 35.531911,
+      "lng": 35.768485,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_3_p2",
+      "name": "الكورنيش الجنوبي",
+      "lat": 35.531818,
+      "lng": 35.77799,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_3_p3",
+      "name": "دوار الشيخ ضاهر",
+      "lat": 35.5317,
+      "lng": 35.7901,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_3_p4",
+      "name": "المرفأ",
+      "lat": 35.531574,
+      "lng": 35.802973,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_3_p5",
+      "name": "شارع بغداد",
+      "lat": 35.531468,
+      "lng": 35.813828,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_3_p6",
+      "name": "المشفى الوطني",
+      "lat": 35.531382,
+      "lng": 35.822598,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "latakia_line_4",
+    "cityId": "latakia",
+    "name": "الكورنيش الغربي - الكراج الشمالي",
+    "code": "LT/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "latakia_line_4_p0",
+      "name": "الكورنيش الغربي",
+      "lat": 35.515249,
+      "lng": 35.780099,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_4_p1",
+      "name": "الطابيات",
+      "lat": 35.514198,
+      "lng": 35.798204,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_4_p2",
+      "name": "شارع بغداد",
+      "lat": 35.531468,
+      "lng": 35.813828,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_4_p3",
+      "name": "الزراعة",
+      "lat": 35.547265,
+      "lng": 35.799562,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_4_p4",
+      "name": "المشروع السابع",
+      "lat": 35.549764,
+      "lng": 35.781735,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_4_p5",
+      "name": "الشاطئ الأزرق",
+      "lat": 35.531911,
+      "lng": 35.768485,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_4_p6",
+      "name": "الكراج الشمالي",
+      "lat": 35.516711,
+      "lng": 35.767068,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "latakia_line_5",
+    "cityId": "latakia",
+    "name": "الأمريكان - سقوبين",
+    "code": "LT/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "latakia_line_5_p0",
+      "name": "الأمريكان",
+      "lat": 35.505359,
+      "lng": 35.774087,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_5_p1",
+      "name": "دوار الأمريكان",
+      "lat": 35.502834,
+      "lng": 35.777842,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_5_p2",
+      "name": "مدخل الأمريكان",
+      "lat": 35.500925,
+      "lng": 35.782612,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_5_p3",
+      "name": "جسر الأمريكان",
+      "lat": 35.500115,
+      "lng": 35.788082,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_5_p4",
+      "name": "دوار سقوبين",
+      "lat": 35.500596,
+      "lng": 35.793634,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_5_p5",
+      "name": "مدخل سقوبين",
+      "lat": 35.502214,
+      "lng": 35.798629,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_5_p6",
+      "name": "سقوبين",
+      "lat": 35.504507,
+      "lng": 35.802692,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "latakia_line_6",
+    "cityId": "latakia",
+    "name": "المشفى الوطني - الصليبة",
+    "code": "LT/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "latakia_line_6_p0",
+      "name": "المشفى الوطني",
+      "lat": 35.531382,
+      "lng": 35.822598,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_6_p1",
+      "name": "دوار المشفى الوطني",
+      "lat": 35.535718,
+      "lng": 35.822237,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_6_p2",
+      "name": "مدخل المشفى الوطني",
+      "lat": 35.54059,
+      "lng": 35.820695,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_6_p3",
+      "name": "دوار شارع بغداد",
+      "lat": 35.5455,
+      "lng": 35.817777,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_6_p4",
+      "name": "دوار الصليبة",
+      "lat": 35.549847,
+      "lng": 35.813727,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_6_p5",
+      "name": "مدخل الصليبة",
+      "lat": 35.553177,
+      "lng": 35.809095,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_6_p6",
+      "name": "الصليبة",
+      "lat": 35.555408,
+      "lng": 35.804512,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "latakia_line_7",
+    "cityId": "latakia",
+    "name": "المشروع العاشر - دمسرخو",
+    "code": "LT/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "latakia_line_7_p0",
+      "name": "المشروع العاشر",
+      "lat": 35.557246,
+      "lng": 35.77827,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_7_p1",
+      "name": "دوار المشروع العاشر",
+      "lat": 35.554966,
+      "lng": 35.773024,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_7_p2",
+      "name": "مدخل المشروع العاشر",
+      "lat": 35.551517,
+      "lng": 35.767558,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_7_p3",
+      "name": "دوار الشاطئ الأزرق",
+      "lat": 35.546973,
+      "lng": 35.762562,
+      "stop": 1
+     },
+     {
+      "id": "latakia_line_7_p4",
+      "name": "دوار دمسرخو",
+      "lat": 35.541806,
+      "lng": 35.758691,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_7_p5",
+      "name": "مدخل دمسرخو",
+      "lat": 35.536651,
+      "lng": 35.7563,
+      "stop": 0.5
+     },
+     {
+      "id": "latakia_line_7_p6",
+      "name": "دمسرخو",
+      "lat": 35.532041,
+      "lng": 35.755255,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "tartus_line_1",
+    "cityId": "tartus",
+    "name": "الكورنيش البحري - حي الثورة",
+    "code": "TR/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "tartus_line_1_p0",
+      "name": "الكورنيش البحري",
+      "lat": 34.896928,
+      "lng": 35.912063,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_1_p1",
+      "name": "المرفأ",
+      "lat": 34.894537,
+      "lng": 35.904383,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_1_p2",
+      "name": "المدينة القديمة",
+      "lat": 34.891934,
+      "lng": 35.896022,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_1_p3",
+      "name": "ساحة المدينة",
+      "lat": 34.889,
+      "lng": 35.8866,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_1_p4",
+      "name": "الكاتدرائية",
+      "lat": 34.886429,
+      "lng": 35.878342,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_1_p5",
+      "name": "حي الرمل",
+      "lat": 34.883584,
+      "lng": 35.869204,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_1_p6",
+      "name": "حي الثورة",
+      "lat": 34.880886,
+      "lng": 35.860539,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "tartus_line_2",
+    "cityId": "tartus",
+    "name": "الغمقة - الملعب البلدي",
+    "code": "TR/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "tartus_line_2_p0",
+      "name": "الغمقة",
+      "lat": 34.912019,
+      "lng": 35.889457,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_2_p1",
+      "name": "البرانية",
+      "lat": 34.904627,
+      "lng": 35.88854,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_2_p2",
+      "name": "شارع هنانو",
+      "lat": 34.89611,
+      "lng": 35.887483,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_2_p3",
+      "name": "ساحة المدينة",
+      "lat": 34.889,
+      "lng": 35.8866,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_2_p4",
+      "name": "المشفى الوطني",
+      "lat": 34.881741,
+      "lng": 35.885699,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_2_p5",
+      "name": "الكراج",
+      "lat": 34.873304,
+      "lng": 35.884652,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_2_p6",
+      "name": "الملعب البلدي",
+      "lat": 34.863992,
+      "lng": 35.883496,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "tartus_line_3",
+    "cityId": "tartus",
+    "name": "المحافظة - الحي الشرقي",
+    "code": "TR/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "tartus_line_3_p0",
+      "name": "المحافظة",
+      "lat": 34.904951,
+      "lng": 35.867233,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_3_p1",
+      "name": "الجامعة",
+      "lat": 34.900981,
+      "lng": 35.872053,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_3_p2",
+      "name": "المنطقة الصناعية",
+      "lat": 34.894194,
+      "lng": 35.880294,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_3_p3",
+      "name": "ساحة المدينة",
+      "lat": 34.889,
+      "lng": 35.8866,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_3_p4",
+      "name": "السوق القديم",
+      "lat": 34.883525,
+      "lng": 35.893248,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_3_p5",
+      "name": "دوار البلدية",
+      "lat": 34.878353,
+      "lng": 35.899527,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_3_p6",
+      "name": "الحي الشرقي",
+      "lat": 34.872926,
+      "lng": 35.906116,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "tartus_line_4",
+    "cityId": "tartus",
+    "name": "حي الرمل - الحي الشمالي",
+    "code": "TR/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "tartus_line_4_p0",
+      "name": "حي الرمل",
+      "lat": 34.883584,
+      "lng": 35.869204,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_4_p1",
+      "name": "الكراج",
+      "lat": 34.873304,
+      "lng": 35.884652,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_4_p2",
+      "name": "دوار البلدية",
+      "lat": 34.878353,
+      "lng": 35.899527,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_4_p3",
+      "name": "المرفأ",
+      "lat": 34.894537,
+      "lng": 35.904383,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_4_p4",
+      "name": "البرانية",
+      "lat": 34.904627,
+      "lng": 35.88854,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_4_p5",
+      "name": "الجامعة",
+      "lat": 34.900981,
+      "lng": 35.872053,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_4_p6",
+      "name": "الحي الشمالي",
+      "lat": 34.889939,
+      "lng": 35.862855,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "tartus_line_5",
+    "cityId": "tartus",
+    "name": "حي الثورة - الملعب البلدي",
+    "code": "TR/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "tartus_line_5_p0",
+      "name": "حي الثورة",
+      "lat": 34.880886,
+      "lng": 35.860539,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_5_p1",
+      "name": "دوار حي الثورة",
+      "lat": 34.877087,
+      "lng": 35.862364,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_5_p2",
+      "name": "مدخل حي الثورة",
+      "lat": 34.873112,
+      "lng": 35.865322,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_5_p3",
+      "name": "دوار حي الرمل",
+      "lat": 34.869458,
+      "lng": 35.869393,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_5_p4",
+      "name": "دوار الملعب البلدي",
+      "lat": 34.866603,
+      "lng": 35.874167,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_5_p5",
+      "name": "مدخل الملعب البلدي",
+      "lat": 34.86481,
+      "lng": 35.879046,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_5_p6",
+      "name": "الملعب البلدي",
+      "lat": 34.863992,
+      "lng": 35.883496,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "tartus_line_6",
+    "cityId": "tartus",
+    "name": "الحي الشرقي - الكورنيش البحري",
+    "code": "TR/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "tartus_line_6_p0",
+      "name": "الحي الشرقي",
+      "lat": 34.872926,
+      "lng": 35.906116,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_6_p1",
+      "name": "دوار الحي الشرقي",
+      "lat": 34.87584,
+      "lng": 35.908953,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_6_p2",
+      "name": "مدخل الحي الشرقي",
+      "lat": 34.879668,
+      "lng": 35.91145,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_6_p3",
+      "name": "دوار الكورنيش البحري",
+      "lat": 34.884194,
+      "lng": 35.913138,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_6_p4",
+      "name": "مدخل الكورنيش البحري",
+      "lat": 34.888916,
+      "lng": 35.913741,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_6_p5",
+      "name": "جسر الكورنيش البحري",
+      "lat": 34.893281,
+      "lng": 35.913274,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_6_p6",
+      "name": "الكورنيش البحري",
+      "lat": 34.896928,
+      "lng": 35.912063,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "tartus_line_7",
+    "cityId": "tartus",
+    "name": "الغمقة - المحافظة",
+    "code": "TR/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "tartus_line_7_p0",
+      "name": "الغمقة",
+      "lat": 34.912019,
+      "lng": 35.889457,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_7_p1",
+      "name": "دوار الغمقة",
+      "lat": 34.912807,
+      "lng": 35.885677,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_7_p2",
+      "name": "مدخل الغمقة",
+      "lat": 34.912884,
+      "lng": 35.88134,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_7_p3",
+      "name": "دوار المحافظة",
+      "lat": 34.911992,
+      "lng": 35.876859,
+      "stop": 1
+     },
+     {
+      "id": "tartus_line_7_p4",
+      "name": "مدخل المحافظة",
+      "lat": 34.910161,
+      "lng": 35.872777,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_7_p5",
+      "name": "جسر المحافظة",
+      "lat": 34.907671,
+      "lng": 35.869527,
+      "stop": 0.5
+     },
+     {
+      "id": "tartus_line_7_p6",
+      "name": "المحافظة",
+      "lat": 34.904951,
+      "lng": 35.867233,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "idlib_line_1",
+    "cityId": "idlib",
+    "name": "السوق المسقوف - الكراج",
+    "code": "ID/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "idlib_line_1_p0",
+      "name": "السوق المسقوف",
+      "lat": 35.944408,
+      "lng": 36.657172,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_1_p1",
+      "name": "الجامع الكبير",
+      "lat": 35.939254,
+      "lng": 36.648485,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_1_p2",
+      "name": "حي الثورة",
+      "lat": 35.934802,
+      "lng": 36.640981,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_1_p3",
+      "name": "دوار الساعة",
+      "lat": 35.9306,
+      "lng": 36.6339,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_1_p4",
+      "name": "حي الضبيط",
+      "lat": 35.92641,
+      "lng": 36.626838,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_1_p5",
+      "name": "حي القصور",
+      "lat": 35.921725,
+      "lng": 36.618943,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_1_p6",
+      "name": "الكراج",
+      "lat": 35.917897,
+      "lng": 36.612491,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "idlib_line_2",
+    "cityId": "idlib",
+    "name": "المشفى الوطني - حي الشمالي",
+    "code": "ID/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "idlib_line_2_p0",
+      "name": "المشفى الوطني",
+      "lat": 35.951806,
+      "lng": 36.63105,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_2_p1",
+      "name": "الملعب البلدي",
+      "lat": 35.946027,
+      "lng": 36.631826,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_2_p2",
+      "name": "دوار المتنبي",
+      "lat": 35.937997,
+      "lng": 36.632906,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_2_p3",
+      "name": "دوار الساعة",
+      "lat": 35.9306,
+      "lng": 36.6339,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_2_p4",
+      "name": "المنطقة الصناعية",
+      "lat": 35.923465,
+      "lng": 36.634859,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_2_p5",
+      "name": "الجامعة",
+      "lat": 35.915976,
+      "lng": 36.635866,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_2_p6",
+      "name": "حي الشمالي",
+      "lat": 35.907168,
+      "lng": 36.63705,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "idlib_line_3",
+    "cityId": "idlib",
+    "name": "حي الجنوبي - مدخل المدينة",
+    "code": "ID/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "idlib_line_3_p0",
+      "name": "حي الجنوبي",
+      "lat": 35.94194,
+      "lng": 36.610442,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_3_p1",
+      "name": "شارع الجلاء",
+      "lat": 35.937562,
+      "lng": 36.619499,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_3_p2",
+      "name": "دوار الزراعة",
+      "lat": 35.933939,
+      "lng": 36.626993,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_3_p3",
+      "name": "دوار الساعة",
+      "lat": 35.9306,
+      "lng": 36.6339,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_3_p4",
+      "name": "المحافظة",
+      "lat": 35.927068,
+      "lng": 36.641207,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_3_p5",
+      "name": "دوار الكرة",
+      "lat": 35.923759,
+      "lng": 36.648052,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_3_p6",
+      "name": "مدخل المدينة",
+      "lat": 35.919815,
+      "lng": 36.65621,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "idlib_line_4",
+    "cityId": "idlib",
+    "name": "حي القصور - حي الشرقي",
+    "code": "ID/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "idlib_line_4_p0",
+      "name": "حي القصور",
+      "lat": 35.921725,
+      "lng": 36.618943,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_4_p1",
+      "name": "الجامعة",
+      "lat": 35.915976,
+      "lng": 36.635866,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_4_p2",
+      "name": "دوار الكرة",
+      "lat": 35.923759,
+      "lng": 36.648052,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_4_p3",
+      "name": "الجامع الكبير",
+      "lat": 35.939254,
+      "lng": 36.648485,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_4_p4",
+      "name": "الملعب البلدي",
+      "lat": 35.946027,
+      "lng": 36.631826,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_4_p5",
+      "name": "شارع الجلاء",
+      "lat": 35.937562,
+      "lng": 36.619499,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_4_p6",
+      "name": "حي الشرقي",
+      "lat": 35.92728,
+      "lng": 36.612052,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "idlib_line_5",
+    "cityId": "idlib",
+    "name": "الكراج - حي الشمالي",
+    "code": "ID/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "idlib_line_5_p0",
+      "name": "الكراج",
+      "lat": 35.917897,
+      "lng": 36.612491,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_5_p1",
+      "name": "دوار الكراج",
+      "lat": 35.914805,
+      "lng": 36.615026,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_5_p2",
+      "name": "مدخل الكراج",
+      "lat": 35.911783,
+      "lng": 36.618616,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_5_p3",
+      "name": "دوار حي القصور",
+      "lat": 35.90928,
+      "lng": 36.623127,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_5_p4",
+      "name": "دوار حي الشمالي",
+      "lat": 35.907649,
+      "lng": 36.628079,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_5_p5",
+      "name": "مدخل حي الشمالي",
+      "lat": 35.907008,
+      "lng": 36.632872,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_5_p6",
+      "name": "حي الشمالي",
+      "lat": 35.907168,
+      "lng": 36.63705,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "idlib_line_6",
+    "cityId": "idlib",
+    "name": "مدخل المدينة - السوق المسقوف",
+    "code": "ID/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "idlib_line_6_p0",
+      "name": "مدخل المدينة",
+      "lat": 35.919815,
+      "lng": 36.65621,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_6_p1",
+      "name": "دوار المحافظة",
+      "lat": 35.923312,
+      "lng": 36.658393,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_6_p2",
+      "name": "دوار الجامع الكبير",
+      "lat": 35.927609,
+      "lng": 36.660058,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_6_p3",
+      "name": "دوار السوق المسقوف",
+      "lat": 35.932384,
+      "lng": 36.660793,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_6_p4",
+      "name": "مدخل السوق المسقوف",
+      "lat": 35.937085,
+      "lng": 36.660429,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_6_p5",
+      "name": "جسر السوق المسقوف",
+      "lat": 35.941183,
+      "lng": 36.659092,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_6_p6",
+      "name": "السوق المسقوف",
+      "lat": 35.944408,
+      "lng": 36.657172,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "idlib_line_7",
+    "cityId": "idlib",
+    "name": "المشفى الوطني - حي الجنوبي",
+    "code": "ID/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "idlib_line_7_p0",
+      "name": "المشفى الوطني",
+      "lat": 35.951806,
+      "lng": 36.63105,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_7_p1",
+      "name": "دوار المشفى الوطني",
+      "lat": 35.951922,
+      "lng": 36.62705,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_7_p2",
+      "name": "مدخل المشفى الوطني",
+      "lat": 35.95131,
+      "lng": 36.622666,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_7_p3",
+      "name": "دوار حي الجنوبي",
+      "lat": 35.949802,
+      "lng": 36.618378,
+      "stop": 1
+     },
+     {
+      "id": "idlib_line_7_p4",
+      "name": "مدخل حي الجنوبي",
+      "lat": 35.947509,
+      "lng": 36.614725,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_7_p5",
+      "name": "جسر حي الجنوبي",
+      "lat": 35.944753,
+      "lng": 36.612075,
+      "stop": 0.5
+     },
+     {
+      "id": "idlib_line_7_p6",
+      "name": "حي الجنوبي",
+      "lat": 35.94194,
+      "lng": 36.610442,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "daraa_line_1",
+    "cityId": "daraa",
+    "name": "درعا البلد - حي الشمالي",
+    "code": "DR/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "daraa_line_1_p0",
+      "name": "درعا البلد",
+      "lat": 32.636517,
+      "lng": 36.118417,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_1_p1",
+      "name": "المحطة",
+      "lat": 32.630902,
+      "lng": 36.113216,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_1_p2",
+      "name": "الكاشف",
+      "lat": 32.62414,
+      "lng": 36.106953,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_1_p3",
+      "name": "ساحة بصرى",
+      "lat": 32.6189,
+      "lng": 36.1021,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_1_p4",
+      "name": "السحاري",
+      "lat": 32.613665,
+      "lng": 36.097251,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_1_p5",
+      "name": "الضاحية",
+      "lat": 32.606457,
+      "lng": 36.090575,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_1_p6",
+      "name": "حي الشمالي",
+      "lat": 32.601954,
+      "lng": 36.086405,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "daraa_line_2",
+    "cityId": "daraa",
+    "name": "الكراج - المنطقة الصناعية",
+    "code": "DR/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "daraa_line_2_p0",
+      "name": "الكراج",
+      "lat": 32.639935,
+      "lng": 36.093402,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_2_p1",
+      "name": "المشفى الوطني",
+      "lat": 32.633772,
+      "lng": 36.095951,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_2_p2",
+      "name": "الملعب البلدي",
+      "lat": 32.625199,
+      "lng": 36.099495,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_2_p3",
+      "name": "ساحة بصرى",
+      "lat": 32.6189,
+      "lng": 36.1021,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_2_p4",
+      "name": "دوار البريد",
+      "lat": 32.612065,
+      "lng": 36.104926,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_2_p5",
+      "name": "الجامعة",
+      "lat": 32.605709,
+      "lng": 36.107554,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_2_p6",
+      "name": "المنطقة الصناعية",
+      "lat": 32.599192,
+      "lng": 36.110249,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "daraa_line_3",
+    "cityId": "daraa",
+    "name": "السوق القديم - مدخل المدينة",
+    "code": "DR/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "daraa_line_3_p0",
+      "name": "السوق القديم",
+      "lat": 32.618721,
+      "lng": 36.074378,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_3_p1",
+      "name": "المحافظة",
+      "lat": 32.618779,
+      "lng": 36.083424,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_3_p2",
+      "name": "دوار الحمامة",
+      "lat": 32.618847,
+      "lng": 36.093931,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_3_p3",
+      "name": "ساحة بصرى",
+      "lat": 32.6189,
+      "lng": 36.1021,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_3_p4",
+      "name": "شارع الشهداء",
+      "lat": 32.618953,
+      "lng": 36.110288,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_3_p5",
+      "name": "الحي الغربي",
+      "lat": 32.619013,
+      "lng": 36.11959,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_3_p6",
+      "name": "مدخل المدينة",
+      "lat": 32.61906,
+      "lng": 36.126842,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "daraa_line_4",
+    "cityId": "daraa",
+    "name": "المحافظة - حي الشرقي",
+    "code": "DR/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "daraa_line_4_p0",
+      "name": "المحافظة",
+      "lat": 32.618779,
+      "lng": 36.083424,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_4_p1",
+      "name": "الضاحية",
+      "lat": 32.606457,
+      "lng": 36.090575,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_4_p2",
+      "name": "الجامعة",
+      "lat": 32.605709,
+      "lng": 36.107554,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_4_p3",
+      "name": "الحي الغربي",
+      "lat": 32.619013,
+      "lng": 36.11959,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_4_p4",
+      "name": "المحطة",
+      "lat": 32.630902,
+      "lng": 36.113216,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_4_p5",
+      "name": "المشفى الوطني",
+      "lat": 32.633772,
+      "lng": 36.095951,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_4_p6",
+      "name": "حي الشرقي",
+      "lat": 32.624962,
+      "lng": 36.081978,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "daraa_line_5",
+    "cityId": "daraa",
+    "name": "السوق القديم - حي الشمالي",
+    "code": "DR/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "daraa_line_5_p0",
+      "name": "السوق القديم",
+      "lat": 32.618721,
+      "lng": 36.074378,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_5_p1",
+      "name": "دوار السوق القديم",
+      "lat": 32.615659,
+      "lng": 36.074068,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_5_p2",
+      "name": "مدخل السوق القديم",
+      "lat": 32.612233,
+      "lng": 36.074691,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_5_p3",
+      "name": "جسر السوق القديم",
+      "lat": 32.608796,
+      "lng": 36.076484,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_5_p4",
+      "name": "دوار حي الشمالي",
+      "lat": 32.605773,
+      "lng": 36.079324,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_5_p5",
+      "name": "مدخل حي الشمالي",
+      "lat": 32.603475,
+      "lng": 36.082808,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_5_p6",
+      "name": "حي الشمالي",
+      "lat": 32.601954,
+      "lng": 36.086405,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "daraa_line_6",
+    "cityId": "daraa",
+    "name": "المنطقة الصناعية - مدخل المدينة",
+    "code": "DR/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "daraa_line_6_p0",
+      "name": "المنطقة الصناعية",
+      "lat": 32.599192,
+      "lng": 36.110249,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_6_p1",
+      "name": "دوار المنطقة الصناعية",
+      "lat": 32.601028,
+      "lng": 36.113997,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_6_p2",
+      "name": "مدخل المنطقة الصناعية",
+      "lat": 32.603775,
+      "lng": 36.117913,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_6_p3",
+      "name": "دوار الحي الغربي",
+      "lat": 32.607367,
+      "lng": 36.121506,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_6_p4",
+      "name": "مدخل الحي الغربي",
+      "lat": 32.61143,
+      "lng": 36.124306,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_6_p5",
+      "name": "جسر الحي الغربي",
+      "lat": 32.615465,
+      "lng": 36.126054,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_6_p6",
+      "name": "مدخل المدينة",
+      "lat": 32.61906,
+      "lng": 36.126842,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "daraa_line_7",
+    "cityId": "daraa",
+    "name": "درعا البلد - الكراج",
+    "code": "DR/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "daraa_line_7_p0",
+      "name": "درعا البلد",
+      "lat": 32.636517,
+      "lng": 36.118417,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_7_p1",
+      "name": "دوار درعا البلد",
+      "lat": 32.638723,
+      "lng": 36.115341,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_7_p2",
+      "name": "مدخل درعا البلد",
+      "lat": 32.64058,
+      "lng": 36.111322,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_7_p3",
+      "name": "دوار المحطة",
+      "lat": 32.641705,
+      "lng": 36.106595,
+      "stop": 1
+     },
+     {
+      "id": "daraa_line_7_p4",
+      "name": "دوار الكراج",
+      "lat": 32.641897,
+      "lng": 36.101684,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_7_p5",
+      "name": "مدخل الكراج",
+      "lat": 32.641207,
+      "lng": 36.097164,
+      "stop": 0.5
+     },
+     {
+      "id": "daraa_line_7_p6",
+      "name": "الكراج",
+      "lat": 32.639935,
+      "lng": 36.093402,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "asSuwayda_line_1",
+    "cityId": "asSuwayda",
+    "name": "دوار المشنقة - شارع المحوري",
+    "code": "SW/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "asSuwayda_line_1_p0",
+      "name": "دوار المشنقة",
+      "lat": 32.722324,
+      "lng": 36.589243,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_1_p1",
+      "name": "دوار العمران",
+      "lat": 32.717568,
+      "lng": 36.582195,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_1_p2",
+      "name": "الكراج",
+      "lat": 32.713199,
+      "lng": 36.575722,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_1_p3",
+      "name": "ساحة تشرين",
+      "lat": 32.709,
+      "lng": 36.5695,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_1_p4",
+      "name": "المشفى الوطني",
+      "lat": 32.704048,
+      "lng": 36.562163,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_1_p5",
+      "name": "الملعب البلدي",
+      "lat": 32.699884,
+      "lng": 36.555993,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_1_p6",
+      "name": "شارع المحوري",
+      "lat": 32.695347,
+      "lng": 36.54927,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "asSuwayda_line_2",
+    "cityId": "asSuwayda",
+    "name": "حي الجلاء - المنطقة الصناعية",
+    "code": "SW/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "asSuwayda_line_2_p0",
+      "name": "حي الجلاء",
+      "lat": 32.728947,
+      "lng": 36.565397,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_2_p1",
+      "name": "السوق القديم",
+      "lat": 32.722419,
+      "lng": 36.56674,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_2_p2",
+      "name": "المحافظة",
+      "lat": 32.716331,
+      "lng": 36.567992,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_2_p3",
+      "name": "ساحة تشرين",
+      "lat": 32.709,
+      "lng": 36.5695,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_2_p4",
+      "name": "دوار الباسل",
+      "lat": 32.701743,
+      "lng": 36.570993,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_2_p5",
+      "name": "الجامعة",
+      "lat": 32.694098,
+      "lng": 36.572565,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_2_p6",
+      "name": "المنطقة الصناعية",
+      "lat": 32.687317,
+      "lng": 36.57396,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "asSuwayda_line_3",
+    "cityId": "asSuwayda",
+    "name": "حي القلعة - مدخل المدينة",
+    "code": "SW/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "asSuwayda_line_3_p0",
+      "name": "حي القلعة",
+      "lat": 32.715243,
+      "lng": 36.542747,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_3_p1",
+      "name": "شارع قنوات",
+      "lat": 32.713056,
+      "lng": 36.552117,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_3_p2",
+      "name": "دوار الشعلة",
+      "lat": 32.711027,
+      "lng": 36.560813,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_3_p3",
+      "name": "ساحة تشرين",
+      "lat": 32.709,
+      "lng": 36.5695,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_3_p4",
+      "name": "الحي الشمالي",
+      "lat": 32.707043,
+      "lng": 36.577887,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_3_p5",
+      "name": "الحي الغربي",
+      "lat": 32.705254,
+      "lng": 36.585551,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_3_p6",
+      "name": "مدخل المدينة",
+      "lat": 32.703216,
+      "lng": 36.594287,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "asSuwayda_line_4",
+    "cityId": "asSuwayda",
+    "name": "الملعب البلدي - الحي الشرقي",
+    "code": "SW/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "asSuwayda_line_4_p0",
+      "name": "الملعب البلدي",
+      "lat": 32.699884,
+      "lng": 36.555993,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_4_p1",
+      "name": "الجامعة",
+      "lat": 32.694098,
+      "lng": 36.572565,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_4_p2",
+      "name": "الحي الغربي",
+      "lat": 32.705254,
+      "lng": 36.585551,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_4_p3",
+      "name": "دوار العمران",
+      "lat": 32.717568,
+      "lng": 36.582195,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_4_p4",
+      "name": "السوق القديم",
+      "lat": 32.722419,
+      "lng": 36.56674,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_4_p5",
+      "name": "شارع قنوات",
+      "lat": 32.713056,
+      "lng": 36.552117,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_4_p6",
+      "name": "الحي الشرقي",
+      "lat": 32.704657,
+      "lng": 36.54874,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "asSuwayda_line_5",
+    "cityId": "asSuwayda",
+    "name": "شارع المحوري - المنطقة الصناعية",
+    "code": "SW/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "asSuwayda_line_5_p0",
+      "name": "شارع المحوري",
+      "lat": 32.695347,
+      "lng": 36.54927,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_5_p1",
+      "name": "دوار شارع المحوري",
+      "lat": 32.692659,
+      "lng": 36.551935,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_5_p2",
+      "name": "مدخل شارع المحوري",
+      "lat": 32.690125,
+      "lng": 36.555629,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_5_p3",
+      "name": "دوار الملعب البلدي",
+      "lat": 32.688152,
+      "lng": 36.560196,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_5_p4",
+      "name": "دوار المنطقة الصناعية",
+      "lat": 32.687031,
+      "lng": 36.565142,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_5_p5",
+      "name": "مدخل المنطقة الصناعية",
+      "lat": 32.686824,
+      "lng": 36.569876,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_5_p6",
+      "name": "المنطقة الصناعية",
+      "lat": 32.687317,
+      "lng": 36.57396,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "asSuwayda_line_6",
+    "cityId": "asSuwayda",
+    "name": "مدخل المدينة - دوار المشنقة",
+    "code": "SW/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "asSuwayda_line_6_p0",
+      "name": "مدخل المدينة",
+      "lat": 32.703216,
+      "lng": 36.594287,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_6_p1",
+      "name": "دوار الحي الغربي",
+      "lat": 32.706167,
+      "lng": 36.595602,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_6_p2",
+      "name": "مدخل الحي الغربي",
+      "lat": 32.709677,
+      "lng": 36.596207,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_6_p3",
+      "name": "جسر الحي الغربي",
+      "lat": 32.713449,
+      "lng": 36.595773,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_6_p4",
+      "name": "موقف الحي الغربي",
+      "lat": 32.717039,
+      "lng": 36.594264,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_6_p5",
+      "name": "سوق الحي الغربي",
+      "lat": 32.720052,
+      "lng": 36.591936,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_6_p6",
+      "name": "دوار المشنقة",
+      "lat": 32.722324,
+      "lng": 36.589243,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "asSuwayda_line_7",
+    "cityId": "asSuwayda",
+    "name": "حي الجلاء - حي القلعة",
+    "code": "SW/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "asSuwayda_line_7_p0",
+      "name": "حي الجلاء",
+      "lat": 32.728947,
+      "lng": 36.565397,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_7_p1",
+      "name": "دوار حي الجلاء",
+      "lat": 32.728253,
+      "lng": 36.560913,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_7_p2",
+      "name": "مدخل حي الجلاء",
+      "lat": 32.726776,
+      "lng": 36.55603,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_7_p3",
+      "name": "دوار شارع قنوات",
+      "lat": 32.724452,
+      "lng": 36.551295,
+      "stop": 1
+     },
+     {
+      "id": "asSuwayda_line_7_p4",
+      "name": "دوار حي القلعة",
+      "lat": 32.721496,
+      "lng": 36.547304,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_7_p5",
+      "name": "مدخل حي القلعة",
+      "lat": 32.718294,
+      "lng": 36.544454,
+      "stop": 0.5
+     },
+     {
+      "id": "asSuwayda_line_7_p6",
+      "name": "حي القلعة",
+      "lat": 32.715243,
+      "lng": 36.542747,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "quneitra_line_1",
+    "cityId": "quneitra",
+    "name": "المحافظة - دوار البلدية",
+    "code": "QN/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "quneitra_line_1_p0",
+      "name": "المحافظة",
+      "lat": 33.14216,
+      "lng": 35.837762,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_1_p1",
+      "name": "الكراج",
+      "lat": 33.137334,
+      "lng": 35.833839,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_1_p2",
+      "name": "المشفى الوطني",
+      "lat": 33.131421,
+      "lng": 35.829032,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_1_p3",
+      "name": "ساحة المدينة",
+      "lat": 33.1256,
+      "lng": 35.8243,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_1_p4",
+      "name": "السوق",
+      "lat": 33.120018,
+      "lng": 35.819762,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_1_p5",
+      "name": "الملعب البلدي",
+      "lat": 33.114107,
+      "lng": 35.814957,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_1_p6",
+      "name": "دوار البلدية",
+      "lat": 33.109038,
+      "lng": 35.810836,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "quneitra_line_2",
+    "cityId": "quneitra",
+    "name": "الحي الشمالي - مدخل المدينة",
+    "code": "QN/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "quneitra_line_2_p0",
+      "name": "الحي الشمالي",
+      "lat": 33.143116,
+      "lng": 35.810002,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_2_p1",
+      "name": "الحي الجنوبي",
+      "lat": 33.136265,
+      "lng": 35.815594,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_2_p2",
+      "name": "الحي الشرقي",
+      "lat": 33.131154,
+      "lng": 35.819766,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_2_p3",
+      "name": "ساحة المدينة",
+      "lat": 33.1256,
+      "lng": 35.8243,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_2_p4",
+      "name": "الحي الغربي",
+      "lat": 33.120223,
+      "lng": 35.828689,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_2_p5",
+      "name": "المدرسة الكبيرة",
+      "lat": 33.115217,
+      "lng": 35.832775,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_2_p6",
+      "name": "مدخل المدينة",
+      "lat": 33.109715,
+      "lng": 35.837267,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "quneitra_line_3",
+    "cityId": "quneitra",
+    "name": "الجامع الكبير - مركز الثقافة",
+    "code": "QN/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "quneitra_line_3_p0",
+      "name": "الجامع الكبير",
+      "lat": 33.124469,
+      "lng": 35.802045,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_3_p1",
+      "name": "دوار الشهداء",
+      "lat": 33.124866,
+      "lng": 35.809844,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_3_p2",
+      "name": "المنطقة الصناعية",
+      "lat": 33.125186,
+      "lng": 35.816144,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_3_p3",
+      "name": "ساحة المدينة",
+      "lat": 33.1256,
+      "lng": 35.8243,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_3_p4",
+      "name": "دوار النصر",
+      "lat": 33.126036,
+      "lng": 35.832873,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_3_p5",
+      "name": "شارع الجلاء",
+      "lat": 33.126347,
+      "lng": 35.839007,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_3_p6",
+      "name": "مركز الثقافة",
+      "lat": 33.126834,
+      "lng": 35.848592,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "quneitra_line_4",
+    "cityId": "quneitra",
+    "name": "دوار الشهداء - الحديقة العامة",
+    "code": "QN/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "quneitra_line_4_p0",
+      "name": "دوار الشهداء",
+      "lat": 33.124866,
+      "lng": 35.809844,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_4_p1",
+      "name": "الملعب البلدي",
+      "lat": 33.114107,
+      "lng": 35.814957,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_4_p2",
+      "name": "المدرسة الكبيرة",
+      "lat": 33.115217,
+      "lng": 35.832775,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_4_p3",
+      "name": "شارع الجلاء",
+      "lat": 33.126347,
+      "lng": 35.839007,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_4_p4",
+      "name": "الكراج",
+      "lat": 33.137334,
+      "lng": 35.833839,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_4_p5",
+      "name": "الحي الجنوبي",
+      "lat": 33.136265,
+      "lng": 35.815594,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_4_p6",
+      "name": "الحديقة العامة",
+      "lat": 33.130465,
+      "lng": 35.805474,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "quneitra_line_5",
+    "cityId": "quneitra",
+    "name": "الجامع الكبير - دوار البلدية",
+    "code": "QN/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "quneitra_line_5_p0",
+      "name": "الجامع الكبير",
+      "lat": 33.124469,
+      "lng": 35.802045,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_5_p1",
+      "name": "دوار الجامع الكبير",
+      "lat": 33.121564,
+      "lng": 35.801639,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_5_p2",
+      "name": "مدخل الجامع الكبير",
+      "lat": 33.118347,
+      "lng": 35.801963,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_5_p3",
+      "name": "جسر الجامع الكبير",
+      "lat": 33.115161,
+      "lng": 35.803226,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_5_p4",
+      "name": "دوار الملعب البلدي",
+      "lat": 33.112402,
+      "lng": 35.80535,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_5_p5",
+      "name": "مدخل الملعب البلدي",
+      "lat": 33.110351,
+      "lng": 35.808027,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_5_p6",
+      "name": "دوار البلدية",
+      "lat": 33.109038,
+      "lng": 35.810836,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "quneitra_line_6",
+    "cityId": "quneitra",
+    "name": "مدخل المدينة - مركز الثقافة",
+    "code": "QN/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "quneitra_line_6_p0",
+      "name": "مدخل المدينة",
+      "lat": 33.109715,
+      "lng": 35.837267,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_6_p1",
+      "name": "دوار المدرسة الكبيرة",
+      "lat": 33.111395,
+      "lng": 35.840491,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_6_p2",
+      "name": "مدخل المدرسة الكبيرة",
+      "lat": 33.113835,
+      "lng": 35.843652,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_6_p3",
+      "name": "دوار مركز الثقافة",
+      "lat": 33.116956,
+      "lng": 35.846283,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_6_p4",
+      "name": "مدخل مركز الثقافة",
+      "lat": 33.12043,
+      "lng": 35.848015,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_6_p5",
+      "name": "جسر مركز الثقافة",
+      "lat": 33.123835,
+      "lng": 35.848721,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_6_p6",
+      "name": "مركز الثقافة",
+      "lat": 33.126834,
+      "lng": 35.848592,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "quneitra_line_7",
+    "cityId": "quneitra",
+    "name": "المحافظة - الحي الشمالي",
+    "code": "QN/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "quneitra_line_7_p0",
+      "name": "المحافظة",
+      "lat": 33.14216,
+      "lng": 35.837762,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_7_p1",
+      "name": "دوار المحافظة",
+      "lat": 33.143824,
+      "lng": 35.833931,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_7_p2",
+      "name": "دوار الكراج",
+      "lat": 33.14511,
+      "lng": 35.829165,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_7_p3",
+      "name": "دوار الحي الجنوبي",
+      "lat": 33.145705,
+      "lng": 35.823807,
+      "stop": 1
+     },
+     {
+      "id": "quneitra_line_7_p4",
+      "name": "دوار الحي الشمالي",
+      "lat": 33.145478,
+      "lng": 35.818469,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_7_p5",
+      "name": "مدخل الحي الشمالي",
+      "lat": 33.144519,
+      "lng": 35.813758,
+      "stop": 0.5
+     },
+     {
+      "id": "quneitra_line_7_p6",
+      "name": "الحي الشمالي",
+      "lat": 33.143116,
+      "lng": 35.810002,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "deirEzZor_line_1",
+    "cityId": "deirEzZor",
+    "name": "الجسر المعلق - هرابش",
+    "code": "DZ/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "deirEzZor_line_1_p0",
+      "name": "الجسر المعلق",
+      "lat": 35.354937,
+      "lng": 40.169575,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_1_p1",
+      "name": "شارع التكايا",
+      "lat": 35.348407,
+      "lng": 40.159705,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_1_p2",
+      "name": "الجورة",
+      "lat": 35.342155,
+      "lng": 40.150255,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_1_p3",
+      "name": "ساحة الحرية",
+      "lat": 35.3359,
+      "lng": 40.1408,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_1_p4",
+      "name": "القصور",
+      "lat": 35.330052,
+      "lng": 40.131961,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_1_p5",
+      "name": "الحويقة",
+      "lat": 35.324375,
+      "lng": 40.123379,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_1_p6",
+      "name": "هرابش",
+      "lat": 35.3167,
+      "lng": 40.111779,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "deirEzZor_line_2",
+    "cityId": "deirEzZor",
+    "name": "الموظفين - شارع الوادي",
+    "code": "DZ/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "deirEzZor_line_2_p0",
+      "name": "الموظفين",
+      "lat": 35.365263,
+      "lng": 40.13111,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_2_p1",
+      "name": "الكراج",
+      "lat": 35.355799,
+      "lng": 40.134234,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_2_p2",
+      "name": "المشفى الوطني",
+      "lat": 35.345981,
+      "lng": 40.137473,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_2_p3",
+      "name": "ساحة الحرية",
+      "lat": 35.3359,
+      "lng": 40.1408,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_2_p4",
+      "name": "الملعب البلدي",
+      "lat": 35.326565,
+      "lng": 40.143881,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_2_p5",
+      "name": "دوار المدلجي",
+      "lat": 35.316368,
+      "lng": 40.147246,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_2_p6",
+      "name": "شارع الوادي",
+      "lat": 35.306739,
+      "lng": 40.150423,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "deirEzZor_line_3",
+    "cityId": "deirEzZor",
+    "name": "السوق المقبي - الصناعة",
+    "code": "DZ/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "deirEzZor_line_3_p0",
+      "name": "السوق المقبي",
+      "lat": 35.345768,
+      "lng": 40.110138,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_3_p1",
+      "name": "المحافظة",
+      "lat": 35.343291,
+      "lng": 40.117833,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_3_p2",
+      "name": "الجامعة",
+      "lat": 35.339411,
+      "lng": 40.12989,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_3_p3",
+      "name": "ساحة الحرية",
+      "lat": 35.3359,
+      "lng": 40.1408,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_3_p4",
+      "name": "الكورنيش",
+      "lat": 35.332222,
+      "lng": 40.15223,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_3_p5",
+      "name": "دوار البانوراما",
+      "lat": 35.328996,
+      "lng": 40.162252,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_3_p6",
+      "name": "الصناعة",
+      "lat": 35.32465,
+      "lng": 40.175759,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "deirEzZor_line_4",
+    "cityId": "deirEzZor",
+    "name": "الحويقة - حي الرصافة",
+    "code": "DZ/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "deirEzZor_line_4_p0",
+      "name": "الحويقة",
+      "lat": 35.324375,
+      "lng": 40.123379,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_4_p1",
+      "name": "دوار المدلجي",
+      "lat": 35.316368,
+      "lng": 40.147246,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_4_p2",
+      "name": "دوار البانوراما",
+      "lat": 35.328996,
+      "lng": 40.162252,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_4_p3",
+      "name": "شارع التكايا",
+      "lat": 35.348407,
+      "lng": 40.159705,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_4_p4",
+      "name": "الكراج",
+      "lat": 35.355799,
+      "lng": 40.134234,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_4_p5",
+      "name": "المحافظة",
+      "lat": 35.343291,
+      "lng": 40.117833,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_4_p6",
+      "name": "حي الرصافة",
+      "lat": 35.330324,
+      "lng": 40.112185,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "deirEzZor_line_5",
+    "cityId": "deirEzZor",
+    "name": "هرابش - شارع الوادي",
+    "code": "DZ/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "deirEzZor_line_5_p0",
+      "name": "هرابش",
+      "lat": 35.3167,
+      "lng": 40.111779,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_5_p1",
+      "name": "دوار هرابش",
+      "lat": 35.313162,
+      "lng": 40.116187,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_5_p2",
+      "name": "مدخل هرابش",
+      "lat": 35.309869,
+      "lng": 40.122144,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_5_p3",
+      "name": "دوار الحويقة",
+      "lat": 35.307367,
+      "lng": 40.129355,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_5_p4",
+      "name": "دوار شارع الوادي",
+      "lat": 35.306031,
+      "lng": 40.137034,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_5_p5",
+      "name": "مدخل شارع الوادي",
+      "lat": 35.305924,
+      "lng": 40.144269,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_5_p6",
+      "name": "شارع الوادي",
+      "lat": 35.306739,
+      "lng": 40.150423,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "deirEzZor_line_6",
+    "cityId": "deirEzZor",
+    "name": "الصناعة - الجسر المعلق",
+    "code": "DZ/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "deirEzZor_line_6_p0",
+      "name": "الصناعة",
+      "lat": 35.32465,
+      "lng": 40.175759,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_6_p1",
+      "name": "دوار الصناعة",
+      "lat": 35.32914,
+      "lng": 40.177782,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_6_p2",
+      "name": "مدخل الصناعة",
+      "lat": 35.334566,
+      "lng": 40.178826,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_6_p3",
+      "name": "جسر الصناعة",
+      "lat": 35.340494,
+      "lng": 40.178403,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_6_p4",
+      "name": "دوار الجسر المعلق",
+      "lat": 35.346235,
+      "lng": 40.176443,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_6_p5",
+      "name": "مدخل الجسر المعلق",
+      "lat": 35.351148,
+      "lng": 40.173288,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_6_p6",
+      "name": "الجسر المعلق",
+      "lat": 35.354937,
+      "lng": 40.169575,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "deirEzZor_line_7",
+    "cityId": "deirEzZor",
+    "name": "الموظفين - السوق المقبي",
+    "code": "DZ/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "deirEzZor_line_7_p0",
+      "name": "الموظفين",
+      "lat": 35.365263,
+      "lng": 40.13111,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_7_p1",
+      "name": "دوار الموظفين",
+      "lat": 35.364364,
+      "lng": 40.126428,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_7_p2",
+      "name": "مدخل الموظفين",
+      "lat": 35.362329,
+      "lng": 40.121519,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_7_p3",
+      "name": "دوار السوق المقبي",
+      "lat": 35.359046,
+      "lng": 40.116992,
+      "stop": 1
+     },
+     {
+      "id": "deirEzZor_line_7_p4",
+      "name": "مدخل السوق المقبي",
+      "lat": 35.354818,
+      "lng": 40.113439,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_7_p5",
+      "name": "جسر السوق المقبي",
+      "lat": 35.350198,
+      "lng": 40.111188,
+      "stop": 0.5
+     },
+     {
+      "id": "deirEzZor_line_7_p6",
+      "name": "السوق المقبي",
+      "lat": 35.345768,
+      "lng": 40.110138,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "raqqa_line_1",
+    "cityId": "raqqa",
+    "name": "دوار الساعة - الرميلة",
+    "code": "RQ/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "raqqa_line_1_p0",
+      "name": "دوار الساعة",
+      "lat": 35.976088,
+      "lng": 39.028034,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_1_p1",
+      "name": "باب بغداد",
+      "lat": 35.971348,
+      "lng": 39.022315,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_1_p2",
+      "name": "سوق الهال",
+      "lat": 35.965559,
+      "lng": 39.015331,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_1_p3",
+      "name": "دوار النعيم",
+      "lat": 35.9594,
+      "lng": 39.0079,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_1_p4",
+      "name": "الكورنيش",
+      "lat": 35.953959,
+      "lng": 39.001335,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_1_p5",
+      "name": "المشلب",
+      "lat": 35.948084,
+      "lng": 38.994247,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_1_p6",
+      "name": "الرميلة",
+      "lat": 35.940876,
+      "lng": 38.985551,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "raqqa_line_2",
+    "cityId": "raqqa",
+    "name": "الدرعية - شارع تل أبيض",
+    "code": "RQ/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "raqqa_line_2_p0",
+      "name": "الدرعية",
+      "lat": 35.982468,
+      "lng": 39.001521,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_2_p1",
+      "name": "الكراج",
+      "lat": 35.976098,
+      "lng": 39.003282,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_2_p2",
+      "name": "المشفى الوطني",
+      "lat": 35.967765,
+      "lng": 39.005587,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_2_p3",
+      "name": "دوار النعيم",
+      "lat": 35.9594,
+      "lng": 39.0079,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_2_p4",
+      "name": "الملعب البلدي",
+      "lat": 35.950444,
+      "lng": 39.010376,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_2_p5",
+      "name": "الفردوس",
+      "lat": 35.943022,
+      "lng": 39.012429,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_2_p6",
+      "name": "شارع تل أبيض",
+      "lat": 35.933937,
+      "lng": 39.014941,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "raqqa_line_3",
+    "cityId": "raqqa",
+    "name": "السوق القديم - الجسر القديم",
+    "code": "RQ/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "raqqa_line_3_p0",
+      "name": "السوق القديم",
+      "lat": 35.963604,
+      "lng": 38.976475,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_3_p1",
+      "name": "المحافظة",
+      "lat": 35.961978,
+      "lng": 38.988629,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_3_p2",
+      "name": "الجامعة",
+      "lat": 35.960863,
+      "lng": 38.996964,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_3_p3",
+      "name": "دوار النعيم",
+      "lat": 35.9594,
+      "lng": 39.0079,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_3_p4",
+      "name": "حي الثكنة",
+      "lat": 35.958024,
+      "lng": 39.018189,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_3_p5",
+      "name": "حي البدو",
+      "lat": 35.956418,
+      "lng": 39.030187,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_3_p6",
+      "name": "الجسر القديم",
+      "lat": 35.955219,
+      "lng": 39.039151,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "raqqa_line_4",
+    "cityId": "raqqa",
+    "name": "المشلب - حي الأندلس",
+    "code": "RQ/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "raqqa_line_4_p0",
+      "name": "المشلب",
+      "lat": 35.948084,
+      "lng": 38.994247,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_4_p1",
+      "name": "الفردوس",
+      "lat": 35.943022,
+      "lng": 39.012429,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_4_p2",
+      "name": "حي البدو",
+      "lat": 35.956418,
+      "lng": 39.030187,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_4_p3",
+      "name": "باب بغداد",
+      "lat": 35.971348,
+      "lng": 39.022315,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_4_p4",
+      "name": "الكراج",
+      "lat": 35.976098,
+      "lng": 39.003282,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_4_p5",
+      "name": "المحافظة",
+      "lat": 35.961978,
+      "lng": 38.988629,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_4_p6",
+      "name": "حي الأندلس",
+      "lat": 35.952356,
+      "lng": 38.983459,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "raqqa_line_5",
+    "cityId": "raqqa",
+    "name": "الرميلة - شارع تل أبيض",
+    "code": "RQ/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "raqqa_line_5_p0",
+      "name": "الرميلة",
+      "lat": 35.940876,
+      "lng": 38.985551,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_5_p1",
+      "name": "دوار الرميلة",
+      "lat": 35.937948,
+      "lng": 38.988879,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_5_p2",
+      "name": "مدخل الرميلة",
+      "lat": 35.935315,
+      "lng": 38.993391,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_5_p3",
+      "name": "جسر الرميلة",
+      "lat": 35.933448,
+      "lng": 38.998868,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_5_p4",
+      "name": "دوار شارع تل أبيض",
+      "lat": 35.932641,
+      "lng": 39.004715,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_5_p5",
+      "name": "مدخل شارع تل أبيض",
+      "lat": 35.932906,
+      "lng": 39.010236,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_5_p6",
+      "name": "شارع تل أبيض",
+      "lat": 35.933937,
+      "lng": 39.014941,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "raqqa_line_6",
+    "cityId": "raqqa",
+    "name": "الجسر القديم - دوار الساعة",
+    "code": "RQ/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "raqqa_line_6_p0",
+      "name": "الجسر القديم",
+      "lat": 35.955219,
+      "lng": 39.039151,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_6_p1",
+      "name": "دوار الجسر القديم",
+      "lat": 35.958634,
+      "lng": 39.039944,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_6_p2",
+      "name": "مدخل الجسر القديم",
+      "lat": 35.962608,
+      "lng": 39.039739,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_6_p3",
+      "name": "جسر الجسر القديم",
+      "lat": 35.966779,
+      "lng": 39.038217,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_6_p4",
+      "name": "دوار باب بغداد",
+      "lat": 35.970649,
+      "lng": 39.035456,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_6_p5",
+      "name": "مدخل باب بغداد",
+      "lat": 35.973799,
+      "lng": 39.031866,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_6_p6",
+      "name": "دوار الساعة",
+      "lat": 35.976088,
+      "lng": 39.028034,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "raqqa_line_7",
+    "cityId": "raqqa",
+    "name": "الدرعية - السوق القديم",
+    "code": "RQ/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "raqqa_line_7_p0",
+      "name": "الدرعية",
+      "lat": 35.982468,
+      "lng": 39.001521,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_7_p1",
+      "name": "دوار الدرعية",
+      "lat": 35.981117,
+      "lng": 38.996397,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_7_p2",
+      "name": "مدخل الدرعية",
+      "lat": 35.978796,
+      "lng": 38.990877,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_7_p3",
+      "name": "دوار المحافظة",
+      "lat": 35.97549,
+      "lng": 38.985596,
+      "stop": 1
+     },
+     {
+      "id": "raqqa_line_7_p4",
+      "name": "دوار السوق القديم",
+      "lat": 35.971528,
+      "lng": 38.981226,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_7_p5",
+      "name": "مدخل السوق القديم",
+      "lat": 35.967409,
+      "lng": 38.978197,
+      "stop": 0.5
+     },
+     {
+      "id": "raqqa_line_7_p6",
+      "name": "السوق القديم",
+      "lat": 35.963604,
+      "lng": 38.976475,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "alHasakah_line_1",
+    "cityId": "alHasakah",
+    "name": "حي الناصرة - حي النشوة",
+    "code": "HK/1",
+    "color": "#34a853",
+    "status": "active",
+    "speed": 20,
+    "nodes": [
+     {
+      "id": "alHasakah_line_1_p0",
+      "name": "حي الناصرة",
+      "lat": 36.521673,
+      "lng": 40.771665,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_1_p1",
+      "name": "حي غويران",
+      "lat": 36.513662,
+      "lng": 40.761704,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_1_p2",
+      "name": "حي المفتي",
+      "lat": 36.508883,
+      "lng": 40.755761,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_1_p3",
+      "name": "الساحة العامة",
+      "lat": 36.5024,
+      "lng": 40.7477,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_1_p4",
+      "name": "حي الصالحية",
+      "lat": 36.496292,
+      "lng": 40.740105,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_1_p5",
+      "name": "حي العزيزية",
+      "lat": 36.489866,
+      "lng": 40.732114,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_1_p6",
+      "name": "حي النشوة",
+      "lat": 36.483255,
+      "lng": 40.723894,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "alHasakah_line_2",
+    "cityId": "alHasakah",
+    "name": "الكراج - المحافظة",
+    "code": "HK/2",
+    "color": "#32ade6",
+    "status": "active",
+    "speed": 18,
+    "nodes": [
+     {
+      "id": "alHasakah_line_2_p0",
+      "name": "الكراج",
+      "lat": 36.52569,
+      "lng": 40.73611,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_2_p1",
+      "name": "المشفى الوطني",
+      "lat": 36.516807,
+      "lng": 40.740531,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_2_p2",
+      "name": "الملعب البلدي",
+      "lat": 36.510822,
+      "lng": 40.743509,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_2_p3",
+      "name": "الساحة العامة",
+      "lat": 36.5024,
+      "lng": 40.7477,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_2_p4",
+      "name": "دوار الباسل",
+      "lat": 36.494621,
+      "lng": 40.751571,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_2_p5",
+      "name": "السوق المركزي",
+      "lat": 36.48687,
+      "lng": 40.755428,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_2_p6",
+      "name": "المحافظة",
+      "lat": 36.479532,
+      "lng": 40.75908,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "alHasakah_line_3",
+    "cityId": "alHasakah",
+    "name": "الجامعة - حي الكلاسة",
+    "code": "HK/3",
+    "color": "#f59e0b",
+    "status": "active",
+    "speed": 22,
+    "nodes": [
+     {
+      "id": "alHasakah_line_3_p0",
+      "name": "الجامعة",
+      "lat": 36.509361,
+      "lng": 40.71595,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_3_p1",
+      "name": "حي الليلية",
+      "lat": 36.506933,
+      "lng": 40.727025,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_3_p2",
+      "name": "حي تل حجر",
+      "lat": 36.504704,
+      "lng": 40.737192,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_3_p3",
+      "name": "الساحة العامة",
+      "lat": 36.5024,
+      "lng": 40.7477,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_3_p4",
+      "name": "الجسر",
+      "lat": 36.500127,
+      "lng": 40.758067,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_3_p5",
+      "name": "المنطقة الصناعية",
+      "lat": 36.497873,
+      "lng": 40.768346,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_3_p6",
+      "name": "حي الكلاسة",
+      "lat": 36.495223,
+      "lng": 40.780434,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "alHasakah_line_4",
+    "cityId": "alHasakah",
+    "name": "حي العزيزية - مدخل المدينة",
+    "code": "HK/4",
+    "color": "#8b5cf6",
+    "status": "active",
+    "speed": 19,
+    "nodes": [
+     {
+      "id": "alHasakah_line_4_p0",
+      "name": "حي العزيزية",
+      "lat": 36.489866,
+      "lng": 40.732114,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_4_p1",
+      "name": "السوق المركزي",
+      "lat": 36.48687,
+      "lng": 40.755428,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_4_p2",
+      "name": "المنطقة الصناعية",
+      "lat": 36.497873,
+      "lng": 40.768346,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_4_p3",
+      "name": "حي غويران",
+      "lat": 36.513662,
+      "lng": 40.761704,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_4_p4",
+      "name": "المشفى الوطني",
+      "lat": 36.516807,
+      "lng": 40.740531,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_4_p5",
+      "name": "حي الليلية",
+      "lat": 36.506933,
+      "lng": 40.727025,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_4_p6",
+      "name": "مدخل المدينة",
+      "lat": 36.495649,
+      "lng": 40.722962,
+      "stop": 1
+     }
+    ]
+   },
+   {
+    "id": "alHasakah_line_5",
+    "cityId": "alHasakah",
+    "name": "حي النشوة - المحافظة",
+    "code": "HK/5",
+    "color": "#ef4444",
+    "status": "active",
+    "speed": 21,
+    "nodes": [
+     {
+      "id": "alHasakah_line_5_p0",
+      "name": "حي النشوة",
+      "lat": 36.483255,
+      "lng": 40.723894,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_5_p1",
+      "name": "دوار حي النشوة",
+      "lat": 36.480856,
+      "lng": 40.728144,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_5_p2",
+      "name": "مدخل حي النشوة",
+      "lat": 36.478836,
+      "lng": 40.73374,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_5_p3",
+      "name": "دوار حي العزيزية",
+      "lat": 36.477612,
+      "lng": 40.740369,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_5_p4",
+      "name": "دوار المحافظة",
+      "lat": 36.477402,
+      "lng": 40.747297,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_5_p5",
+      "name": "مدخل المحافظة",
+      "lat": 36.47815,
+      "lng": 40.753712,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_5_p6",
+      "name": "المحافظة",
+      "lat": 36.479532,
+      "lng": 40.75908,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "alHasakah_line_6",
+    "cityId": "alHasakah",
+    "name": "حي الكلاسة - حي الناصرة",
+    "code": "HK/6",
+    "color": "#14b8a6",
+    "status": "active",
+    "speed": 17,
+    "nodes": [
+     {
+      "id": "alHasakah_line_6_p0",
+      "name": "حي الكلاسة",
+      "lat": 36.495223,
+      "lng": 40.780434,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_6_p1",
+      "name": "دوار حي الكلاسة",
+      "lat": 36.499382,
+      "lng": 40.781787,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_6_p2",
+      "name": "مدخل حي الكلاسة",
+      "lat": 36.504295,
+      "lng": 40.782158,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_6_p3",
+      "name": "جسر حي الكلاسة",
+      "lat": 36.509537,
+      "lng": 40.781152,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_6_p4",
+      "name": "دوار حي الناصرة",
+      "lat": 36.514486,
+      "lng": 40.778779,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_6_p5",
+      "name": "مدخل حي الناصرة",
+      "lat": 36.518602,
+      "lng": 40.775415,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_6_p6",
+      "name": "حي الناصرة",
+      "lat": 36.521673,
+      "lng": 40.771665,
+      "stop": 0.5
+     }
+    ]
+   },
+   {
+    "id": "alHasakah_line_7",
+    "cityId": "alHasakah",
+    "name": "الكراج - الجامعة",
+    "code": "HK/7",
+    "color": "#ec4899",
+    "status": "draft",
+    "speed": 23,
+    "nodes": [
+     {
+      "id": "alHasakah_line_7_p0",
+      "name": "الكراج",
+      "lat": 36.52569,
+      "lng": 40.73611,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_7_p1",
+      "name": "دوار الكراج",
+      "lat": 36.52482,
+      "lng": 40.731404,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_7_p2",
+      "name": "مدخل الكراج",
+      "lat": 36.523029,
+      "lng": 40.726536,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_7_p3",
+      "name": "دوار الجامعة",
+      "lat": 36.520248,
+      "lng": 40.722129,
+      "stop": 1
+     },
+     {
+      "id": "alHasakah_line_7_p4",
+      "name": "مدخل الجامعة",
+      "lat": 36.516738,
+      "lng": 40.718768,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_7_p5",
+      "name": "جسر الجامعة",
+      "lat": 36.512954,
+      "lng": 40.716755,
+      "stop": 0.5
+     },
+     {
+      "id": "alHasakah_line_7_p6",
+      "name": "الجامعة",
+      "lat": 36.509361,
+      "lng": 40.71595,
+      "stop": 1
+     }
+    ]
+   }
+  ],
+  "transfer": 3
+ }
+}

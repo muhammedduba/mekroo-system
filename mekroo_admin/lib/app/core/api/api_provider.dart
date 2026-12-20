@@ -26,6 +26,11 @@ class ApiProvider {
     ),
   );
 
+  /// Answers the requests in the app (mock server) before they reach the network; called once by `main.dart`.
+  static void useInterceptor(Interceptor interceptor) {
+    if (!_dio.interceptors.contains(interceptor)) _dio.interceptors.add(interceptor);
+  }
+
   /// Replaces the browser adapter in tests.
   @visibleForTesting
   static set debugAdapter(HttpClientAdapter adapter) => _dio.httpClientAdapter = adapter;

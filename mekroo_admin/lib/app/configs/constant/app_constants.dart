@@ -61,6 +61,10 @@ abstract class AppConstants {
   static const int reducedFadeDuration = duration150;
 
   /// Toast lifetime: `setTimeout(() => U(''), 4000)`.
+  /// Mock server answer time (ms), so loading and saving show like with a server.
+  static const int mockServerMinLatency = 180;
+  static const int mockServerMaxLatency = 420;
+
   static const int toastDuration = duration4000;
 
   /// Delay between two list items appearing, and how many items get staggered.

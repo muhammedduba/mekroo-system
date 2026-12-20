@@ -11,6 +11,11 @@ abstract class AppUrls {
 
   static const String _localOrigin = 'http://localhost';
 
+  /// Answer `/api/network` from the in-app mock server (`MockServerInterceptor`), on by default until the
+  /// real server is deployed: `--dart-define=MOCK_SERVER=false` sends the requests to [baseUrl].
+  // TODO(backend): default to false once /api/network is deployed.
+  static const bool useMockServer = bool.fromEnvironment('MOCK_SERVER', defaultValue: true);
+
   /// Network snapshot endpoint: GET loads `{data, revision}`, PUT saves `{data, revision}`.
   static const String network = '/api/network';
 

@@ -7,7 +7,7 @@ import 'package:mekroo_admin/app/core/services/map/app_map_camera_service.dart';
 import 'package:mekroo_admin/app/core/services/messages/app_messages_service.dart';
 import 'package:mekroo_admin/app/features/cities/design/controller/cities_controller.dart';
 import 'package:mekroo_admin/app/features/dashboard/design/controller/dashboard_controller.dart';
-import 'package:mekroo_admin/app/features/network/data/repository/network_fake_repository.dart';
+import 'package:mekroo_admin/app/features/network/data/repository/network_api_repository.dart';
 import 'package:mekroo_admin/app/features/network/data/repository/network_repository.dart';
 import 'package:mekroo_admin/app/features/routes/edit/design/controller/route_edit_controller.dart';
 import 'package:mekroo_admin/app/features/routes/list/design/controller/routes_controller.dart';
@@ -33,8 +33,8 @@ class AppBindingsServices extends Bindings {
     if (!Get.isRegistered<TileProvider>()) Get.put<TileProvider>(NetworkTileProvider(), permanent: true);
 
     /// Network data
-    // TODO(backend): register NetworkApiRepository instead of the fake one when /api/network is deployed.
-    Get.lazyPut<NetworkRepository>(() => NetworkFakeRepository(), fenix: true);
+    // /api/network: the in-app mock server answers it until the real one is deployed (AppUrls.useMockServer).
+    Get.lazyPut<NetworkRepository>(() => NetworkApiRepository(), fenix: true);
 
     /// Workspace: the network being edited and the screen selection, for the whole session
     Get.put<WorkspaceController>(
