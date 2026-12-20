@@ -51,10 +51,25 @@ class _AppBrowserServiceWeb implements AppBrowserService {
   void openInWindow(String path) => (web.window.top ?? web.window).location.assign(path);
 
   @override
-  String get address => web.window.location.pathname;
+  String get address {
+    // The screen address inside the site: hosted under a folder (`--base-href /mekroo-system/`), that folder
+    // is left out, as the router does
+    final path = web.window.location.pathname;
+    final base = _basePath;
+    if (base.isEmpty || !path.startsWith(base)) return path;
+    final inside = path.substring(base.length);
+    return inside.startsWith('/') ? inside : '/$inside';
+  }
 
   @override
-  void replaceAddress(String path) => web.window.history.replaceState(web.window.history.state, '', path);
+  void replaceAddress(String path) =>
+      web.window.history.replaceState(web.window.history.state, '', '$_basePath$path');
+
+  /// The `<base href>` folder without its trailing slash: empty when the app is served at the site root.
+  String get _basePath {
+    final path = Uri.parse(web.document.baseURI).path;
+    return path.endsWith('/') ? path.substring(0, path.length - 1) : path;
+  }
 
   @override
   void pickColor({required String color, required Rect rect, required void Function(String color) onChanged}) {
