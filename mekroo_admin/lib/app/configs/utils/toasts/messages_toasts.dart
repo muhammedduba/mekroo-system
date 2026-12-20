@@ -34,18 +34,19 @@ bool get _reduceMotion => WidgetsBinding.instance.platformDispatcher.accessibili
 /// Kept for Mekroo parity: the original has a single toast style.
 void showSuccessToast(String text) => showToast(text);
 
-/// Fades in and slides up 12px (only fades with reduced motion).
+/// Fades in and springs up 12px, a little past its place (only fades with reduced motion).
 Widget _toastAnimation(AnimationController controller, CancelFunc cancelFunc, Widget child) {
   final reduceMotion = _reduceMotion;
   final curved = CurvedAnimation(parent: controller, curve: Curves.easeOutCubic, reverseCurve: Curves.easeInCubic);
+  final rise = CurvedAnimation(parent: controller, curve: Curves.easeOutBack, reverseCurve: Curves.easeInCubic);
 
   return AnimatedBuilder(
-    animation: curved,
+    animation: Listenable.merge([curved, rise]),
     child: child,
     builder: (context, child) => Opacity(
       opacity: curved.value,
       child: Transform.translate(
-        offset: Offset(0, reduceMotion ? 0 : AppConstants.toastSlideOffset * (1 - curved.value)),
+        offset: Offset(0, reduceMotion ? 0 : AppConstants.toastSlideOffset * (1 - rise.value)),
         child: child,
       ),
     ),

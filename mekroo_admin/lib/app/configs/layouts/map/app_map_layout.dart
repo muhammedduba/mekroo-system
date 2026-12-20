@@ -19,6 +19,7 @@ import 'package:mekroo_admin/app/core/services/browser/app_browser_service.dart'
 import 'app_map_overlays_layout.dart';
 import 'app_map_pin_layout.dart';
 import 'app_map_press_tracker.dart';
+import 'app_map_reveal.dart';
 import 'app_map_scene.dart';
 
 /// The route map of every route screen (`MapCanvas` of page.tsx): OpenStreetMap tiles in the original
@@ -87,13 +88,17 @@ class AppMapLayout extends StatefulWidget {
   State<AppMapLayout> createState() => _AppMapLayoutState();
 }
 
-class _AppMapLayoutState extends State<AppMapLayout> with SingleTickerProviderStateMixin {
+class _AppMapLayoutState extends State<AppMapLayout> with TickerProviderStateMixin {
   final _map = MapController();
 
   /// flutter_map listens to keys on its own focus node: keep it out of the Tab order (the `.map` div
   /// is not focusable; the tools and the attribution are).
   final _keyboardFocus = FocusNode(debugLabel: 'AppMapLayout', skipTraversal: true, canRequestFocus: false);
   late final AnimationController _glide;
+
+  /// The reveal of the route shown (comet, springing pins, travelling light), null at rest.
+  late final AnimationController _revealClock = AnimationController(vsync: this)..addListener(_revealTick);
+  AppMapReveal? _reveal;
 
   /// The tile layer, rebuilt only when the reduced-motion setting changes (its State, and the tiles it
   /// holds, are kept: FR-023 of 005).
@@ -128,6 +133,10 @@ class _AppMapLayoutState extends State<AppMapLayout> with SingleTickerProviderSt
   void initState() {
     super.initState();
     _glide = AnimationController(vsync: this)..addListener(_glideTick);
+    // After the first frame: the reduced-motion setting is known then
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _startReveal(AppMapScene(cityId: '', cityName: '', cityCenter: widget.scene.cityCenter));
+    });
   }
 
   @override
@@ -135,11 +144,13 @@ class _AppMapLayoutState extends State<AppMapLayout> with SingleTickerProviderSt
     super.didUpdateWidget(oldWidget);
     // `useEffect(() => { C(city); Z(14); }, [city.id, focus])`
     if (oldWidget.scene.cityId != widget.scene.cityId || oldWidget.focus != widget.focus) _centerCity();
+    if (oldWidget.scene.points != widget.scene.points) _startReveal(oldWidget.scene);
   }
 
   @override
   void dispose() {
     _glide.dispose();
+    _revealClock.dispose();
     _map.dispose();
     _keyboardFocus.dispose();
     super.dispose();
@@ -218,6 +229,7 @@ class _AppMapLayoutState extends State<AppMapLayout> with SingleTickerProviderSt
             children: [
               _tilesFor(context),
               ?_line(scene),
+              ?_glows(scene),
               if (!widget.isPreview) AppMapLabelLayout(cityName: scene.cityName),
               _control(
                 AppMapToolsLayout(
@@ -258,7 +270,9 @@ class _AppMapLayoutState extends State<AppMapLayout> with SingleTickerProviderSt
     final color = scene.color;
     if (color == null || scene.points.length < 2) return null;
 
-    final points = [for (final point in scene.points) point.point];
+    final drawn = _reveal?.drawnLine(_revealTime);
+    final points = drawn ?? [for (final point in scene.points) point.point];
+    if (points.length < 2) return null;
     return PolylineLayer(
       simplificationTolerance: 0,
       polylines: [
@@ -293,19 +307,66 @@ class _AppMapLayoutState extends State<AppMapLayout> with SingleTickerProviderSt
             point: scene.points[i].point,
             width: AppMapPinLayout.size,
             height: AppMapPinLayout.size,
-            child: AppMapPinLayout(
-              number: i + 1,
-              color: color,
-              label: i == 0 || i == last ? scene.points[i].name : null,
-              tooltip: widget.mode.canMovePins
-                  ? AppStrings.pinDragHint.trParams({'name': scene.points[i].name})
-                  : scene.points[i].name,
-              onPressed: () => _pressedPointId = scene.points[i].id,
+            // Springs in when the comet reaches it, then rests at its size (deviation D2)
+            child: AppMapPinEntranceLayout(
+              scale: _reveal?.pinScale(i, _revealTime) ?? AppConstants.scaleFull,
+              child: AppMapPinLayout(
+                number: i + 1,
+                color: color,
+                label: i == 0 || i == last ? scene.points[i].name : null,
+                tooltip: widget.mode.canMovePins
+                    ? AppStrings.pinDragHint.trParams({'name': scene.points[i].name})
+                    : scene.points[i].name,
+                onPressed: () => _pressedPointId = scene.points[i].id,
+              ),
             ),
           ),
       ],
     );
   }
+
+  /// The comet drawing the line, then the light riding it, while the route is revealed.
+  Widget? _glows(AppMapScene scene) {
+    final glows = _reveal?.glows(_revealTime) ?? const [];
+    if (glows.isEmpty) return null;
+    final color = scene.color ?? AppColors.brand;
+
+    return IgnorePointer(
+      child: MarkerLayer(
+        markers: [
+          for (final glow in glows)
+            Marker(
+              point: glow.point,
+              width: AppMapGlowLayout.size,
+              height: AppMapGlowLayout.size,
+              child: AppMapGlowLayout(color: color, glow: glow),
+            ),
+        ],
+      ),
+    );
+  }
+
+  /// region Reveal
+  double get _revealTime => _revealClock.value * (_revealClock.duration?.inMilliseconds ?? 0);
+
+  /// Reveals the route shown when it is another one than [before]'s (not an edit of it).
+  void _startReveal(AppMapScene before) {
+    final scene = widget.scene;
+    if (context.reduceMotion || !AppMapReveal.isNewRoute(before, scene)) return;
+
+    final reveal = AppMapReveal(scene.points);
+    _reveal = reveal;
+    _revealClock
+      ..duration = reveal.duration
+      ..forward(from: 0);
+  }
+
+  void _revealTick() {
+    if (_revealClock.isCompleted) _reveal = null;
+    setState(() {});
+  }
+
+  /// endregion Reveal
 
   /// region Pointer
   void _pointerDown(PointerDownEvent event) {

@@ -103,6 +103,8 @@ Future<(FakeBrowserService, MapEvents)> pumpMap(
     width: width,
     disableAnimations: disableAnimations,
   );
+  // The route reveal (comet, springing pins) ends before the map is checked at rest
+  await tester.pumpAndSettle();
   return (browser, events);
 }
 

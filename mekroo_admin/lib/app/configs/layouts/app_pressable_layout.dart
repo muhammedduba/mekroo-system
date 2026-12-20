@@ -98,8 +98,9 @@ class _AppPressableLayoutState extends State<AppPressableLayout> {
       content = AnimatedScale(
         // No press scale with reduced motion (contracts §3 of 009)
         scale: _isPressed && !context.reduceMotion ? widget.scale : AppConstants.scaleFull,
-        duration: context.motion(AppConstants.pressDuration),
-        curve: Curves.easeOut,
+        // Sinks fast under the pointer, springs back a little past its size on release (iOS feel)
+        duration: context.motion(_isPressed ? AppConstants.pressDuration : AppConstants.pressReleaseDuration),
+        curve: _isPressed ? Curves.easeOut : Curves.easeOutBack,
         child: content,
       );
     }

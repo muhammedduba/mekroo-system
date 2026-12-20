@@ -57,25 +57,32 @@ interface, `NetworkRepository` (`lib/app/features/network/data/repository/`), ha
 
 | Source | What it does |
 |---|---|
-| `NetworkFakeRepository` (**default**) | An in-browser stand-in for the original server. It starts with no saved network (revision 0), so the app shows the original's demo data and the "نسخة توضيحية" banner. Calls take 300 ms. It checks saves with the server's rules: the first save inserts, every later one needs the current revision, anything else is a 409. A page reload starts empty again. |
-| `NetworkApiRepository` | `GET` and `PUT /api/network` through `ApiProvider` (dio), the same contract as the original server (`reference/web/app/api/network/route.ts`). |
+| `NetworkApiRepository` (**the app**) | `GET` and `PUT /api/network` through `ApiProvider` (dio), the same contract as the original server (`reference/web/app/api/network/route.ts`). |
+| `NetworkFakeRepository` (tests) | An in-memory stand-in with the server's rules, used by the tests. |
+
+### Mock server (default until the API is deployed)
+
+While `AppUrls.useMockServer` is on (the default), `main.dart` adds `MockServerInterceptor` to the
+app's dio client: `/api/network` is answered inside the browser by `MockNetworkServer`
+(`lib/app/core/api/mock/`), with the same rules as `route.ts` (validation and its Arabic errors, the
+revision protocol, 409 on an old revision).
+
+- It starts with `assets/mock/network_seed.json` (revision 1): the 14 governorates and 7 microbus lines
+  each, the same lines as the mobile app's mock backend. Station names are real districts and
+  landmarks, their positions are laid out around the governorate seat, not their real places.
+  Rebuild it with `python3 tool/generate_mock_network.py`.
+- Saves are kept in the browser (`localStorage`), so a reload shows them. Clear the site data to start
+  from the seed again.
+- Answers take 180–420 ms, so loading and saving show like with a server.
 
 ## Switch to the real server
 
-1. **Register the API source.** In `lib/app/core/services/app_bindings_services.dart`, replace the line
-   under `// TODO(backend)`:
+1. **Turn the mock server off** at build time (no code change):
 
-   ```dart
-   Get.lazyPut<NetworkRepository>(() => NetworkFakeRepository(), fenix: true);
+   ```powershell
+   flutter build web --release --dart-define=MOCK_SERVER=false
    ```
 
-   with:
-
-   ```dart
-   Get.lazyPut<NetworkRepository>(() => NetworkApiRepository(), fenix: true);
-   ```
-
-   This is the only code change.
 2. **Choose the server address** at build time.
    - **Same origin**: by default, requests go to the page's own origin, like the original
      `fetch('/api/network')`. Serve the app and the API from the same site, and the session cookie is

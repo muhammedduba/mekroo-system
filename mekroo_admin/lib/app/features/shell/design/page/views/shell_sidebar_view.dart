@@ -23,6 +23,7 @@ import 'package:mekroo_admin/app/configs/theme/app_text_style.dart';
 import 'package:mekroo_admin/app/features/shell/design/controller/shell_controller.dart';
 import 'package:mekroo_admin/app/features/shell/design/controller/shell_event.dart';
 
+import 'shell_nav_glider_view.dart';
 import 'shell_nav_item_view.dart';
 
 /// `aside.sidebar`: 224px, 185px at ≤1200, 74px icons only at ≤1000, hidden at ≤650.
@@ -132,15 +133,21 @@ class _SidebarContent extends GetView<ShellController> {
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
                         const SizedBox(height: AppDimensions.paddingOrMargin4),
-                        for (final item in WorkspaceTabEnum.navItems)
-                          ShellNavItemView(
-                            icon: _navIcon(item),
-                            // The sidebar names are the breadcrumb names of the four screens
-                            label: item.breadcrumbKey.tr,
-                            isActive: tab.navTab == item,
-                            isCurrent: tab == item,
-                            onPressed: () => controller.on(event: ShellEvent.navItemPressed(item)),
-                          ),
+                        // The active background flows from item to item
+                        ShellNavGliderView(
+                          activeIndex: WorkspaceTabEnum.navItems.indexOf(tab.navTab),
+                          items: [
+                            for (final item in WorkspaceTabEnum.navItems)
+                              ShellNavItemView(
+                                icon: _navIcon(item),
+                                // The sidebar names are the breadcrumb names of the four screens
+                                label: item.breadcrumbKey.tr,
+                                isActive: tab.navTab == item,
+                                isCurrent: tab == item,
+                                onPressed: () => controller.on(event: ShellEvent.navItemPressed(item)),
+                              ),
+                          ],
+                        ),
                       ],
                     );
                   }),

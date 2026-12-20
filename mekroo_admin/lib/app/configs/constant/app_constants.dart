@@ -13,6 +13,7 @@ abstract class AppConstants {
   /// Constant opacity
   static const double opacity00 = 0.0;
   static const double opacity01 = 1.0;
+  static const double opacityGlow = 0.55;
 
   /// `button:disabled` opacity.
   static const double opacityDisabled = 0.4;
@@ -35,6 +36,7 @@ abstract class AppConstants {
 
   /// Motion (milliseconds). The original has no animation; these are the Constitution IV additions.
   static const int pressDuration = 120;
+  static const int pressReleaseDuration = 360;
   static const int hoverDuration = duration150;
   static const int dialogDuration = duration200;
   static const int toastAnimationDuration = duration250;
@@ -49,6 +51,13 @@ abstract class AppConstants {
   static const double fadeThroughSplit = 0.35;
   static const double fadeThroughStartScale = 0.98;
 
+  /// The incoming screen also sharpens from a light blur and rises this far (px), like text in the Claude app.
+  static const double fadeThroughBlur = 6;
+  static const double fadeThroughRise = 10;
+
+  /// Below this sigma a blur is not drawn at all.
+  static const double blurVisible = 0.2;
+
   /// Dashboard: count-up, bar growth and donut sweep, and the slide of the tall chart panels
   /// (fraction of their height).
   static const int valueAnimationDuration = 800;
@@ -61,6 +70,36 @@ abstract class AppConstants {
   static const int reducedFadeDuration = duration150;
 
   /// Toast lifetime: `setTimeout(() => U(''), 4000)`.
+  /// Route reveal on the map (deviation D2 of the motion work): a comet draws the line from the origin,
+  /// each pin springs in as it passes, then a light rides the route once.
+  static const int mapRevealDelay = 120;
+  static const int mapRevealDrawMin = 900;
+  static const int mapRevealDrawMax = 1600;
+  static const int mapRevealDrawPerPoint = 70;
+  static const int mapRevealPinDuration = 520;
+  static const int mapRevealTravelDelay = 300;
+  static const int mapRevealTravelDuration = 1800;
+  static const int mapRevealCometTail = 4;
+  static const double mapRevealCometTailStep = 0.025;
+
+  /// Spring of the pins and pressed controls: settles in about one wave.
+  static const double springDamping = 6;
+  static const double springFrequency = 1.15;
+
+  /// Sidebar highlight flowing between nav items: whole time, share taken by the leading edge, and when it
+  /// starts melting into the new item.
+  static const int navGlideDuration = 420;
+  static const double navGlideLead = 0.6;
+  static const double navGlideFade = 0.7;
+
+  /// Hover light on the cards: fade time, light size (share of the card), strength, and the 3D lean
+  /// toward the pointer (radians at the card edge) with its perspective.
+  static const int spotlightDuration = 260;
+  static const double spotlightReach = 0.9;
+  static const double spotlightOpacity = 0.09;
+  static const double spotlightTilt = 0.06;
+  static const double spotlightPerspective = 0.0012;
+
   /// Mock server answer time (ms), so loading and saving show like with a server.
   static const int mockServerMinLatency = 180;
   static const int mockServerMaxLatency = 420;

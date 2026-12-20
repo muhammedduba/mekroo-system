@@ -110,6 +110,15 @@ abstract class AppDimensions {
 
   ///endregion gap
 
+  ///region map reveal
+  /// The comet head (glow and core) and the travelling light.
+  static const double mapCometGlow = 26.0;
+  static const double mapCometCore = 10.0;
+  static const double mapCometCoreBorder = 2.5;
+  static const double mapCometBlur = 10.0;
+
+  ///endregion map reveal
+
   ///region radius
   static const double radius3 = 3.0;
   static const double radius4 = 4.0;

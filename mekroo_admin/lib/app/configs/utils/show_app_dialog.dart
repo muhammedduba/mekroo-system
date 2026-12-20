@@ -50,7 +50,10 @@ Future<T?> showAppDialog<T>({
           child: ScaleTransition(
             scale: dialogContext.reduceMotion
                 ? kAlwaysCompleteAnimation
-                : Tween(begin: AppConstants.dialogStartScale, end: AppConstants.scaleFull).animate(curved),
+                // The box springs a little past its size as it lands (iOS sheet feel)
+                : Tween(begin: AppConstants.dialogStartScale, end: AppConstants.scaleFull).animate(
+                    CurvedAnimation(parent: animation, curve: Curves.easeOutBack, reverseCurve: Curves.easeInCubic),
+                  ),
             child: child,
           ),
         ),

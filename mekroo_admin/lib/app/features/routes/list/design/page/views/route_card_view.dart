@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart' show OverflowBoxFit;
 import 'package:get/get.dart';
+import 'package:mekroo_admin/app/configs/animations/app_hover_spotlight.dart';
 import 'package:mekroo_admin/app/configs/constant/app_breakpoints.dart';
 import 'package:mekroo_admin/app/configs/constant/app_constants.dart';
 import 'package:mekroo_admin/app/configs/constant/app_dimensions.dart';
@@ -58,59 +59,65 @@ class _RouteCardViewState extends State<RouteCardView> {
       // Inside the button node, so the button itself reads as selected
       child: Semantics(
         selected: isSelected,
-        child: AnimatedContainer(
-          duration: context.fade(AppConstants.hoverDuration),
-          // `padding:14px 8px 30px`: the bottom room holds the status (and the code at ≤1200)
-          padding: const EdgeInsets.fromLTRB(
-            AppDimensions.paddingOrMargin8,
-            AppDimensions.paddingOrMargin14,
-            AppDimensions.paddingOrMargin8,
-            AppDimensions.paddingOrMargin30,
-          ),
-          decoration: BoxDecoration(
-            color: background,
-            borderRadius: BorderRadius.circular(AppDimensions.radius8),
-            border: Border.all(
-              color: isSelected ? AppColors.routeCardSelectedBorder : AppColors.transparent,
-              width: AppDimensions.border1,
+        // A light in the route color follows the pointer over the card
+        child: AppHoverSpotlight(
+          borderRadius: BorderRadius.circular(AppDimensions.radius8),
+          color: color,
+          tilts: false,
+          child: AnimatedContainer(
+            duration: context.fade(AppConstants.hoverDuration),
+            // `padding:14px 8px 30px`: the bottom room holds the status (and the code at ≤1200)
+            padding: const EdgeInsets.fromLTRB(
+              AppDimensions.paddingOrMargin8,
+              AppDimensions.paddingOrMargin14,
+              AppDimensions.paddingOrMargin8,
+              AppDimensions.paddingOrMargin30,
             ),
-          ),
-          child: Stack(
-            clipBehavior: Clip.none,
-            children: [
-              // `grid-template-columns:33px 1fr auto` (26px 1fr at ≤1200, where the 32px bus overflows its column)
-              Row(
-                spacing: isLaptopDown ? AppDimensions.gap6 : AppDimensions.gap8,
-                children: [
-                  SizedBox(
-                    width: isLaptopDown ? AppDimensions.width26 : AppDimensions.width33,
-                    child: OverflowBox(
-                      fit: OverflowBoxFit.deferToChild,
-                      minWidth: AppDimensions.width32,
-                      maxWidth: AppDimensions.width32,
-                      alignment: AlignmentDirectional.centerStart,
-                      child: RouteBusView(color: color, iconSize: AppDimensions.iconSize22),
-                    ),
-                  ),
-                  Expanded(child: texts),
-                  if (!isLaptopDown) code,
-                ],
+            decoration: BoxDecoration(
+              color: background,
+              borderRadius: BorderRadius.circular(AppDimensions.radius8),
+              border: Border.all(
+                color: isSelected ? AppColors.routeCardSelectedBorder : AppColors.transparent,
+                width: AppDimensions.border1,
               ),
-              // The code before the status, as in the DOM (the order they are read in)
-              if (isLaptopDown)
+            ),
+            child: Stack(
+              clipBehavior: Clip.none,
+              children: [
+                // `grid-template-columns:33px 1fr auto` (26px 1fr at ≤1200, where the 32px bus overflows its column)
+                Row(
+                  spacing: isLaptopDown ? AppDimensions.gap6 : AppDimensions.gap8,
+                  children: [
+                    SizedBox(
+                      width: isLaptopDown ? AppDimensions.width26 : AppDimensions.width33,
+                      child: OverflowBox(
+                        fit: OverflowBoxFit.deferToChild,
+                        minWidth: AppDimensions.width32,
+                        maxWidth: AppDimensions.width32,
+                        alignment: AlignmentDirectional.centerStart,
+                        child: RouteBusView(color: color, iconSize: AppDimensions.iconSize22),
+                      ),
+                    ),
+                    Expanded(child: texts),
+                    if (!isLaptopDown) code,
+                  ],
+                ),
+                // The code before the status, as in the DOM (the order they are read in)
+                if (isLaptopDown)
+                  Positioned(
+                    bottom: -AppDimensions.paddingOrMargin30 + AppDimensions.position8,
+                    left: AppDimensions.position8 - AppDimensions.paddingOrMargin8,
+                    child: code,
+                  ),
+                // `.status`: bottom 8, left 12 (right 10 at ≤1200), inside the 30px bottom padding
                 Positioned(
                   bottom: -AppDimensions.paddingOrMargin30 + AppDimensions.position8,
-                  left: AppDimensions.position8 - AppDimensions.paddingOrMargin8,
-                  child: code,
+                  left: isLaptopDown ? null : AppDimensions.position12 - AppDimensions.paddingOrMargin8,
+                  right: isLaptopDown ? AppDimensions.position10 - AppDimensions.paddingOrMargin8 : null,
+                  child: _Status(isActive: route.status.isActive),
                 ),
-              // `.status`: bottom 8, left 12 (right 10 at ≤1200), inside the 30px bottom padding
-              Positioned(
-                bottom: -AppDimensions.paddingOrMargin30 + AppDimensions.position8,
-                left: isLaptopDown ? null : AppDimensions.position12 - AppDimensions.paddingOrMargin8,
-                right: isLaptopDown ? AppDimensions.position10 - AppDimensions.paddingOrMargin8 : null,
-                child: _Status(isActive: route.status.isActive),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),

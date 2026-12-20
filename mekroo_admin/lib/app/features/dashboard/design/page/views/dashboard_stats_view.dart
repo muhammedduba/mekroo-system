@@ -3,6 +3,7 @@ import 'package:get/get.dart';
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:mekroo_admin/app/configs/animations/app_count_up_text.dart';
 import 'package:mekroo_admin/app/configs/animations/app_fade_slide_in.dart';
+import 'package:mekroo_admin/app/configs/animations/app_hover_spotlight.dart';
 import 'package:mekroo_admin/app/configs/constant/app_breakpoints.dart';
 import 'package:mekroo_admin/app/configs/constant/app_constants.dart';
 import 'package:mekroo_admin/app/configs/constant/app_dimensions.dart';
@@ -102,7 +103,15 @@ class _StatCard extends StatelessWidget {
     final isTabletDown = context.isTabletDown;
 
     // Its own group for assistive technology (a `<div>` card of the original)
-    return Semantics(container: true, child: _card(context, isLaptopDown, isTabletDown));
+    // The light follows the pointer and the card leans toward it (same card at rest)
+    return Semantics(
+      container: true,
+      child: AppHoverSpotlight(
+        borderRadius: BorderRadius.circular(AppDimensions.radius12),
+        color: color,
+        child: _card(context, isLaptopDown, isTabletDown),
+      ),
+    );
   }
 
   Widget _card(BuildContext context, bool isLaptopDown, bool isTabletDown) {
